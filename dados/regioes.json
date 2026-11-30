@@ -3540,7 +3540,7 @@
     "JP": 1
    },
    "termo": "presente para contador",
-   "atualizado": "2026-11-24",
+   "atualizado": "2026-11-30",
    "termo_mundo": "calculator",
    "atualizado_mundo": "2026-11-29"
   },
@@ -3607,36 +3607,36 @@
     "IR": 2
    },
    "termo": "presente para arquiteto",
-   "atualizado": "2026-11-24",
+   "atualizado": "2026-11-30",
    "termo_mundo": "architect",
    "atualizado_mundo": "2026-11-29"
   },
   "Profissão: Professores": {
    "estados": {
-    "PB": 100,
-    "AL": 96,
-    "MT": 77,
-    "AM": 66,
-    "ES": 66,
-    "SP": 64,
-    "MS": 64,
-    "MA": 64,
-    "PR": 63,
-    "PE": 57,
-    "CE": 57,
-    "RJ": 56,
-    "PA": 56,
-    "MG": 54,
-    "RS": 54,
-    "BA": 52,
-    "DF": 52,
+    "AL": 100,
+    "PB": 84,
+    "RN": 69,
+    "ES": 63,
+    "PE": 56,
+    "SP": 56,
+    "BA": 56,
+    "RJ": 55,
+    "MA": 55,
+    "AM": 55,
+    "PR": 55,
+    "RS": 53,
+    "MS": 52,
+    "MG": 50,
     "SC": 50,
-    "GO": 36,
-    "TO": 10,
-    "RO": 8,
-    "PI": 8,
-    "RN": 8,
-    "SE": 7
+    "MT": 49,
+    "CE": 46,
+    "DF": 38,
+    "PA": 35,
+    "RO": 9,
+    "TO": 9,
+    "PI": 7,
+    "SE": 6,
+    "GO": 4
    },
    "cidades": [],
    "paises": {
@@ -3667,15 +3667,12 @@
     "TH": 2
    },
    "termo": "presente para professor",
-   "atualizado": "2026-11-24",
+   "atualizado": "2026-11-30",
    "termo_mundo": "teacher gift",
    "atualizado_mundo": "2026-11-29"
   },
   "Profissão: Beleza: salão e barbearia": {
-   "estados": {
-    "PR": 100,
-    "DF": 16
-   },
+   "estados": {},
    "cidades": [],
    "paises": {
     "AU": 100,
@@ -3737,31 +3734,28 @@
     "RU": 1
    },
    "termo": "decoração barbearia",
-   "atualizado": "2026-11-24",
+   "atualizado": "2026-11-30",
    "termo_mundo": "barber",
    "atualizado_mundo": "2026-11-29"
   },
   "Profissão: Beleza: unhas e estética": {
    "estados": {
     "SP": 100,
-    "RJ": 60,
-    "CE": 60,
-    "BA": 56,
-    "PR": 56,
-    "RS": 56,
-    "MG": 36,
-    "TO": 16,
-    "RN": 12,
-    "AL": 12,
+    "PE": 95,
+    "RJ": 75,
+    "PR": 70,
+    "RS": 58,
+    "SC": 58,
+    "MG": 50,
+    "SE": 8,
     "MS": 8,
-    "PE": 8,
-    "SC": 8,
+    "RN": 8,
+    "CE": 8,
+    "AL": 8,
     "GO": 8,
-    "MA": 4,
-    "ES": 4,
-    "MT": 4,
     "DF": 4,
-    "PA": 4
+    "BA": 4,
+    "ES": 4
    },
    "cidades": [],
    "paises": {
@@ -3773,7 +3767,7 @@
     "CA": 7
    },
    "termo": "porta esmalte",
-   "atualizado": "2026-11-24",
+   "atualizado": "2026-11-30",
    "termo_mundo": "nail polish holder",
    "atualizado_mundo": "2026-11-29"
   },
@@ -3850,15 +3844,14 @@
     "JP": 1
    },
    "termo": "presente para confeiteira",
-   "atualizado": "2026-11-24",
+   "atualizado": "2026-11-30",
    "termo_mundo": "chef",
    "atualizado_mundo": "2026-11-29"
   },
   "Profissão: Segurança: polícia e bombeiros": {
    "estados": {
     "MG": 100,
-    "SP": 40,
-    "DF": 20
+    "SP": 50
    },
    "cidades": [],
    "paises": {
@@ -3913,7 +3906,7 @@
     "RU": 1
    },
    "termo": "presente para policial",
-   "atualizado": "2026-11-25",
+   "atualizado": "2026-11-30",
    "termo_mundo": "police",
    "atualizado_mundo": "2026-11-29"
   },
@@ -3923,102 +3916,104 @@
    "paises": {
     "DK": 100,
     "FR": 32,
-    "CM": 27,
-    "NO": 27,
-    "SH": 26,
-    "CI": 23,
-    "CA": 13,
+    "NO": 26,
+    "CM": 26,
+    "SH": 25,
+    "CI": 24,
     "BE": 13,
-    "BD": 13,
-    "PH": 12,
+    "CA": 13,
+    "BD": 12,
     "TN": 12,
-    "CD": 11,
-    "HK": 11,
-    "ID": 11,
+    "PH": 11,
     "MA": 11,
+    "HK": 11,
     "GB": 11,
-    "DZ": 10,
-    "MY": 10,
+    "ID": 11,
+    "DZ": 11,
+    "CD": 10,
+    "MY": 9,
+    "GH": 9,
     "IE": 9,
-    "US": 9,
-    "LK": 9,
     "SG": 9,
-    "CH": 9,
+    "CH": 8,
+    "US": 8,
+    "LK": 8,
     "NG": 8,
-    "IN": 8,
     "KE": 8,
-    "NP": 8,
+    "IN": 7,
+    "NP": 7,
     "ZA": 7,
-    "NL": 7,
-    "PK": 6,
     "BG": 6,
+    "NL": 6,
+    "PK": 6,
     "RO": 6,
     "TH": 6,
-    "AE": 6,
+    "AE": 5,
     "HU": 5,
+    "SE": 5,
     "AU": 5,
     "NZ": 5,
-    "SE": 5,
-    "VN": 5,
+    "CZ": 5,
     "KR": 5,
-    "RS": 5,
-    "IQ": 4,
-    "CZ": 4,
+    "VN": 4,
     "PT": 4,
+    "RS": 4,
+    "SK": 4,
+    "IQ": 4,
     "GR": 4,
     "DE": 4,
-    "FI": 4,
+    "FI": 3,
     "AT": 3,
-    "PL": 3,
     "UA": 3,
+    "PL": 3,
     "EG": 3,
     "TW": 3,
     "IL": 3,
     "SA": 3,
     "RU": 2,
     "ES": 2,
-    "AR": 2,
-    "IR": 2,
-    "IT": 2,
     "CL": 2,
-    "BR": 2,
-    "MX": 2,
+    "IR": 2,
+    "AR": 2,
+    "IT": 2,
+    "MX": 1,
+    "BR": 1,
     "TR": 1,
     "CO": 1,
     "PE": 1,
     "JP": 1
    },
    "termo": "presente para programador",
-   "atualizado": "2026-11-25",
+   "atualizado": "2026-11-30",
    "termo_mundo": "programmer",
-   "atualizado_mundo": "2026-11-24"
+   "atualizado_mundo": "2026-11-30"
   },
   "Profissão: Formatura (geral)": {
    "estados": {
-    "PI": 100,
-    "PB": 69,
-    "RN": 63,
-    "PE": 58,
-    "MA": 45,
-    "BA": 31,
-    "MG": 24,
-    "CE": 23,
-    "RS": 18,
-    "SC": 18,
-    "RJ": 14,
-    "AL": 9,
-    "SP": 8,
+    "PB": 100,
+    "PI": 91,
+    "PE": 90,
+    "RN": 76,
+    "MA": 60,
+    "BA": 58,
+    "MG": 40,
+    "CE": 31,
+    "SC": 26,
+    "RS": 25,
+    "RJ": 21,
+    "AL": 15,
+    "SP": 11,
     "SE": 8,
-    "TO": 4,
-    "RO": 4,
-    "ES": 3,
-    "GO": 3,
-    "PA": 3,
+    "RO": 8,
+    "TO": 8,
+    "PA": 6,
+    "GO": 5,
+    "AM": 5,
+    "ES": 5,
+    "PR": 5,
+    "DF": 3,
     "MS": 3,
-    "PR": 2,
-    "AM": 2,
-    "DF": 2,
-    "MT": 2
+    "MT": 3
    },
    "cidades": [],
    "paises": {
@@ -4063,14 +4058,12 @@
     "FR": 1
    },
    "termo": "lembrancinha de formatura",
-   "atualizado": "2026-11-25",
+   "atualizado": "2026-11-30",
    "termo_mundo": "graduation",
    "atualizado_mundo": "2026-11-25"
   },
   "Profissão: Influenciadores e criadores": {
-   "estados": {
-    "SP": 100
-   },
+   "estados": {},
    "cidades": [],
    "paises": {
     "NL": 100,
@@ -4082,7 +4075,7 @@
     "IN": 6
    },
    "termo": "presente para influenciadora",
-   "atualizado": "2026-11-25",
+   "atualizado": "2026-11-30",
    "termo_mundo": "phone tripod mount",
    "atualizado_mundo": "2026-11-25"
   },
@@ -4162,123 +4155,122 @@
     "IR": 3
    },
    "termo": "decoração setup streamer",
-   "atualizado": "2026-11-25",
+   "atualizado": "2026-11-30",
    "termo_mundo": "streamer",
    "atualizado_mundo": "2026-11-25"
   },
   "Personalizado: DTF e estampas": {
    "estados": {
-    "PE": 100,
-    "SP": 76,
-    "RJ": 76,
-    "PR": 58,
-    "MG": 52,
-    "MA": 11,
-    "RS": 11,
-    "DF": 5,
-    "BA": 5,
-    "ES": 5,
-    "SC": 5,
-    "GO": 5,
-    "PA": 5,
-    "CE": 5
+    "PR": 100,
+    "SP": 85,
+    "RJ": 78,
+    "MG": 71,
+    "PI": 14,
+    "SC": 14,
+    "PB": 14,
+    "PE": 14,
+    "ES": 7,
+    "MS": 7,
+    "BA": 7,
+    "RS": 7,
+    "PA": 7,
+    "DF": 7
    },
    "cidades": [],
    "paises": {},
    "termo": "dtf personalizado",
-   "atualizado": "2026-11-25"
+   "atualizado": "2026-11-30"
   },
   "Personalizado: Camisetas e moletons": {
    "estados": {
     "SP": 100,
-    "MT": 97,
+    "MT": 98,
     "RS": 95,
-    "PR": 90,
+    "TO": 92,
+    "PR": 91,
+    "DF": 81,
     "SC": 81,
-    "RO": 78,
-    "TO": 77,
-    "MS": 72,
-    "DF": 62,
-    "GO": 54,
-    "MG": 40,
+    "MS": 68,
+    "RO": 62,
+    "GO": 57,
+    "MG": 41,
     "AL": 32,
-    "PB": 30,
-    "ES": 25,
-    "BA": 22,
-    "RJ": 21,
-    "PA": 18,
-    "PE": 13,
+    "PB": 26,
+    "BA": 23,
+    "RJ": 22,
+    "PE": 21,
+    "ES": 20,
+    "PA": 17,
     "SE": 3,
     "PI": 2,
+    "AM": 2,
     "RN": 1,
-    "MA": 1,
-    "CE": 1,
-    "AM": 1
+    "MA": 1
    },
    "cidades": [],
    "paises": {},
    "termo": "camiseta personalizada",
-   "atualizado": "2026-11-25"
+   "atualizado": "2026-11-30"
   },
   "Personalizado: Uniformes": {
    "estados": {
-    "PI": 100,
-    "PA": 61,
-    "MG": 40,
-    "GO": 38,
-    "SP": 30,
-    "BA": 28,
-    "RS": 28,
-    "RJ": 23,
-    "PR": 16,
-    "MT": 4,
+    "TO": 100,
+    "MT": 38,
+    "MG": 25,
+    "PE": 20,
+    "SP": 18,
+    "RS": 17,
+    "PR": 14,
+    "BA": 12,
+    "RJ": 11,
+    "MA": 4,
     "AM": 4,
-    "ES": 4,
-    "MS": 2,
-    "DF": 2,
-    "CE": 2,
-    "MA": 2,
-    "SC": 2
+    "ES": 2,
+    "GO": 2,
+    "PA": 2,
+    "SC": 2,
+    "DF": 1,
+    "CE": 1
    },
    "cidades": [],
    "paises": {},
    "termo": "uniforme personalizado",
-   "atualizado": "2026-11-25"
+   "atualizado": "2026-11-30"
   },
   "Personalizado: Canecas e copos": {
    "estados": {
-    "AC": 100,
-    "RO": 87,
-    "MG": 83,
-    "RJ": 83,
-    "ES": 80,
-    "SC": 79,
-    "PR": 71,
-    "SP": 71,
-    "BA": 70,
-    "MT": 69,
-    "GO": 68,
-    "DF": 67,
-    "PB": 66,
-    "CE": 64,
-    "PA": 64,
-    "PE": 63,
-    "MS": 62,
-    "RS": 61,
-    "RN": 60,
-    "AL": 57,
-    "PI": 57,
-    "MA": 55,
-    "AM": 50,
-    "TO": 46,
-    "SE": 35,
-    "RR": 13,
-    "AP": 11
+    "MG": 100,
+    "RJ": 98,
+    "ES": 97,
+    "SC": 95,
+    "AC": 94,
+    "BA": 86,
+    "SP": 86,
+    "RO": 85,
+    "PR": 85,
+    "PB": 82,
+    "MT": 81,
+    "DF": 81,
+    "GO": 81,
+    "PE": 80,
+    "TO": 78,
+    "MS": 77,
+    "CE": 77,
+    "RS": 74,
+    "PA": 71,
+    "AL": 66,
+    "AM": 66,
+    "RN": 65,
+    "MA": 64,
+    "PI": 59,
+    "SE": 43,
+    "AP": 16,
+    "RR": 15
    },
    "cidades": [],
    "paises": {},
    "termo": "caneca personalizada",
-   "atualizado": "2026-11-25"
+   "atualizado": "2026-11-30"
   },
   "Personalizado: Garrafas e squeezes": {
    "estados": {
@@ -4287,148 +4279,141 @@
    "cidades": [],
    "paises": {},
    "termo": "squeeze personalizado",
-   "atualizado": "2026-11-25"
+   "atualizado": "2026-11-30"
   },
   "Personalizado: Ecobags e sacolas": {
    "estados": {
     "AL": 100,
-    "RN": 93,
-    "PB": 93,
-    "RJ": 80,
-    "ES": 65,
-    "SP": 56,
-    "BA": 52,
-    "DF": 50,
-    "PE": 50,
-    "RS": 50,
-    "CE": 47,
-    "SC": 47,
-    "MG": 34,
-    "GO": 30,
-    "PR": 28,
-    "RR": 28,
-    "SE": 4,
-    "PI": 4,
-    "MA": 2,
-    "PA": 2
+    "PB": 67,
+    "RJ": 61,
+    "MS": 56,
+    "ES": 50,
+    "PE": 47,
+    "SP": 45,
+    "RS": 43,
+    "SC": 41,
+    "PA": 40,
+    "BA": 36,
+    "PR": 29,
+    "MG": 25,
+    "CE": 25,
+    "SE": 5,
+    "PI": 5,
+    "DF": 5,
+    "RN": 3,
+    "GO": 3
    },
    "cidades": [],
    "paises": {},
    "termo": "ecobag personalizada",
-   "atualizado": "2026-11-25"
+   "atualizado": "2026-11-30"
   },
   "Personalizado: Almofadas e têxteis": {
    "estados": {
-    "PE": 100,
-    "MG": 92,
-    "SC": 85,
-    "SP": 78,
-    "RJ": 57,
-    "PR": 57,
-    "AL": 14,
-    "RN": 14,
-    "ES": 7,
-    "RS": 7,
-    "MT": 7,
-    "DF": 7,
-    "CE": 7,
-    "BA": 7,
-    "GO": 7
+    "SP": 100,
+    "MG": 100,
+    "SC": 83,
+    "RJ": 75,
+    "PR": 66,
+    "SE": 25,
+    "RS": 16,
+    "RN": 8,
+    "PB": 8,
+    "BA": 8,
+    "CE": 8,
+    "PE": 8
    },
    "cidades": [],
    "paises": {},
    "termo": "almofada personalizada",
-   "atualizado": "2026-11-25"
+   "atualizado": "2026-11-30"
   },
   "Personalizado: Bonés e acessórios": {
    "estados": {
-    "SC": 100,
-    "MG": 75,
-    "RJ": 60,
-    "SP": 50,
-    "RS": 45,
-    "PR": 45,
-    "PB": 15,
-    "RN": 10,
-    "ES": 10,
-    "MA": 10,
-    "AL": 10,
-    "BA": 5,
-    "CE": 5,
-    "DF": 5,
-    "PE": 5,
-    "PA": 5,
-    "GO": 5
+    "PA": 100,
+    "SC": 67,
+    "MG": 53,
+    "RS": 39,
+    "RJ": 39,
+    "SP": 35,
+    "BA": 35,
+    "PR": 32,
+    "PB": 7,
+    "ES": 7,
+    "MA": 7,
+    "AL": 7,
+    "DF": 7,
+    "RN": 3,
+    "CE": 3,
+    "PE": 3,
+    "GO": 3
    },
    "cidades": [],
    "paises": {},
    "termo": "boné personalizado",
-   "atualizado": "2026-11-25"
+   "atualizado": "2026-11-30"
   },
   "Personalizado: Quadros, pôsteres e azulejos": {
    "estados": {
-    "AC": 100,
-    "MS": 21,
-    "DF": 20,
-    "RN": 20,
-    "MT": 17,
-    "RJ": 15,
-    "MG": 15,
-    "SP": 14,
-    "PR": 14,
-    "RS": 13,
-    "PA": 13,
-    "SC": 11,
-    "BA": 10,
-    "CE": 10,
-    "GO": 8,
-    "ES": 1,
-    "SE": 1,
-    "AL": 1,
-    "PE": 1,
-    "PB": 1,
-    "AM": 1,
-    "MA": 1
+    "DF": 100,
+    "MS": 86,
+    "RJ": 78,
+    "SP": 68,
+    "SC": 65,
+    "MG": 63,
+    "RS": 60,
+    "PR": 52,
+    "GO": 50,
+    "BA": 39,
+    "MT": 10,
+    "PI": 10,
+    "AM": 7,
+    "PB": 7,
+    "ES": 5,
+    "CE": 5,
+    "PA": 5,
+    "PE": 5,
+    "RN": 5,
+    "MA": 5
    },
    "cidades": [],
    "paises": {},
    "termo": "quadro personalizado",
-   "atualizado": "2026-11-25"
+   "atualizado": "2026-11-30"
   },
   "Personalizado: Adesivos e vinil": {
    "estados": {
-    "TO": 100,
-    "PB": 87,
-    "SP": 81,
-    "MG": 81,
-    "RO": 79,
-    "ES": 78,
-    "RJ": 77,
-    "PA": 74,
-    "PE": 72,
-    "MS": 70,
-    "MT": 68,
-    "SE": 65,
-    "PI": 64,
-    "AM": 63,
-    "BA": 63,
-    "MA": 62,
-    "PR": 62,
-    "SC": 60,
-    "AL": 59,
-    "RS": 59,
-    "DF": 56,
-    "GO": 49,
-    "RN": 42,
-    "CE": 41,
-    "AP": 12,
-    "RR": 12,
-    "AC": 10
+    "MS": 100,
+    "SP": 97,
+    "MG": 97,
+    "RJ": 95,
+    "PB": 94,
+    "MA": 93,
+    "PE": 91,
+    "ES": 89,
+    "PA": 87,
+    "MT": 87,
+    "BA": 79,
+    "SE": 78,
+    "PR": 77,
+    "PI": 74,
+    "RS": 72,
+    "AL": 72,
+    "CE": 71,
+    "SC": 69,
+    "GO": 67,
+    "RN": 56,
+    "AM": 55,
+    "DF": 50,
+    "AP": 19,
+    "RR": 14,
+    "TO": 11,
+    "RO": 10
    },
    "cidades": [],
    "paises": {},
    "termo": "adesivo personalizado",
-   "atualizado": "2026-11-25"
+   "atualizado": "2026-11-30"
   },
   "Personalizado: Papelaria e convites": {
    "estados": {
@@ -4589,11 +4574,11 @@
   }
  },
  "subindo": {
-  "atualizado": "2026-11-29",
+  "atualizado": "2026-11-30",
   "termos": [
    {
     "busca": "caneta de impressão 3d",
-    "alta": "Mais 40%",
+    "alta": "Mais 120%",
     "base": "impressão 3d"
    },
    {
@@ -4602,62 +4587,72 @@
     "base": "decoração"
    },
    {
-    "busca": "decoração de natal simples e bonita",
-    "alta": "Mais 4.700%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração de natal barata e criativa",
-    "alta": "Mais 4.500%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração de natal para imprimir",
-    "alta": "Mais 3.450%",
-    "base": "decoração"
-   },
-   {
     "busca": "novembro azul decoração",
-    "alta": "Mais 2.500%",
+    "alta": "Mais 3.250%",
+    "base": "decoração"
+   },
+   {
+    "busca": "guirlanda de natal",
+    "alta": "Mais 3.100%",
     "base": "decoração"
    },
    {
     "busca": "decoração de porta natal",
-    "alta": "Mais 2.350%",
+    "alta": "Mais 3.050%",
     "base": "decoração"
    },
    {
-    "busca": "decoração para outubro rosa",
-    "alta": "Mais 1.950%",
+    "busca": "decoração de natal para imprimir",
+    "alta": "Mais 2.500%",
     "base": "decoração"
    },
    {
     "busca": "ideias de decoração de natal",
-    "alta": "Mais 1.850%",
+    "alta": "Mais 2.100%",
     "base": "decoração"
    },
    {
-    "busca": "decoração arvore de natal",
-    "alta": "Mais 1.850%",
+    "busca": "decoração black friday",
+    "alta": "Mais 2.000%",
     "base": "decoração"
    },
    {
     "busca": "outubro rosa decoração",
-    "alta": "Mais 1.600%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração de árvore de natal",
-    "alta": "Mais 1.550%",
+    "alta": "Mais 1.750%",
     "base": "decoração"
    },
    {
     "busca": "papai noel decoração",
-    "alta": "Mais 1.550%",
+    "alta": "Mais 1.600%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração arvore de natal",
+    "alta": "Mais 1.600%",
+    "base": "decoração"
+   },
+   {
+    "busca": "arvore de natal",
+    "alta": "Mais 1.600%",
     "base": "decoração"
    },
    {
     "busca": "decoração de arvore de natal",
+    "alta": "Mais 1.600%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração de natal simples",
+    "alta": "Mais 1.550%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração de árvore de natal",
+    "alta": "Mais 1.500%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração de natal externa",
     "alta": "Mais 1.500%",
     "base": "decoração"
    },
@@ -4667,58 +4662,48 @@
     "base": "decoração"
    },
    {
-    "busca": "decoração natal",
-    "alta": "Mais 1.350%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração de natal simples",
+    "busca": "decoracao de natal",
     "alta": "Mais 1.300%",
     "base": "decoração"
    },
    {
-    "busca": "decoração de mesa de natal",
-    "alta": "Mais 1.050%",
+    "busca": "natal decoração",
+    "alta": "Mais 1.300%",
     "base": "decoração"
    },
    {
-    "busca": "decoração de natal externa",
-    "alta": "Mais 1.000%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração black friday",
-    "alta": "Mais 1.000%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração natalina",
-    "alta": "Mais 900%",
+    "busca": "natal",
+    "alta": "Mais 1.250%",
     "base": "decoração"
    },
    {
     "busca": "vila natalina decoração",
-    "alta": "Mais 900%",
+    "alta": "Mais 1.150%",
     "base": "decoração"
    },
    {
-    "busca": "decoração dia das crianças",
+    "busca": "decoração de mesa de natal",
+    "alta": "Mais 1.150%",
+    "base": "decoração"
+   },
+   {
+    "busca": "enfeites de natal",
+    "alta": "Mais 950%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração para outubro rosa",
+    "alta": "Mais 950%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração natalina",
     "alta": "Mais 850%",
     "base": "decoração"
    },
    {
-    "busca": "decoração de natal 2026",
+    "busca": "decoração dia das crianças",
     "alta": "Mais 800%",
-    "base": "decoração"
-   },
-   {
-    "busca": "vila de natal decoração",
-    "alta": "Mais 750%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração natal 2026",
-    "alta": "Mais 750%",
     "base": "decoração"
    }
   ]
