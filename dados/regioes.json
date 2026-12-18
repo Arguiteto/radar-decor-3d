@@ -74,31 +74,31 @@
   },
   "Cachepôs e vasos": {
    "termo": "cachepot",
-   "atualizado": "2026-12-13",
+   "atualizado": "2026-12-18",
    "estados": {
-    "RJ": 100,
-    "DF": 94,
-    "MG": 93,
-    "SP": 88,
-    "MS": 88,
-    "ES": 83,
-    "PI": 82,
-    "GO": 82,
-    "RS": 75,
-    "SE": 74,
-    "PR": 74,
-    "SC": 70,
-    "MT": 65,
-    "PB": 50,
-    "BA": 46,
-    "AM": 43,
-    "PE": 37,
-    "CE": 29,
-    "PA": 25,
-    "TO": 6,
-    "AL": 6,
-    "RN": 6,
-    "MA": 3
+    "DF": 100,
+    "RJ": 95,
+    "ES": 93,
+    "MG": 90,
+    "GO": 86,
+    "SP": 86,
+    "RS": 74,
+    "PI": 71,
+    "PR": 71,
+    "SC": 68,
+    "MS": 67,
+    "MT": 42,
+    "BA": 36,
+    "PE": 31,
+    "PA": 31,
+    "CE": 23,
+    "TO": 9,
+    "SE": 7,
+    "AL": 4,
+    "MA": 4,
+    "PB": 4,
+    "RN": 3,
+    "AM": 3
    },
    "cidades": [],
    "termo_mundo": "planter",
@@ -417,12 +417,12 @@
   },
   "Luminária lua e litofanias": {
    "estados": {
-    "SC": 100,
-    "RJ": 84,
-    "SP": 53,
-    "MG": 38,
-    "DF": 7,
-    "RS": 7
+    "RJ": 100,
+    "RS": 81,
+    "SP": 54,
+    "MG": 45,
+    "DF": 9,
+    "PE": 9
    },
    "cidades": [],
    "paises": {
@@ -454,28 +454,28 @@
     "FR": 4
    },
    "termo": "luminária lua",
-   "atualizado": "2026-12-13",
+   "atualizado": "2026-12-18",
    "termo_mundo": "moon lamp",
    "atualizado_mundo": "2026-12-16"
   },
   "Vasos autoirrigáveis e jardim": {
    "estados": {
     "SE": 100,
-    "RS": 74,
-    "MG": 71,
-    "BA": 60,
-    "MA": 53,
-    "AL": 53,
-    "SC": 49,
-    "SP": 49,
-    "GO": 48,
-    "RJ": 46,
-    "ES": 45,
-    "PE": 41,
-    "PA": 28,
-    "PR": 28,
-    "CE": 24,
-    "PB": 1
+    "RS": 90,
+    "MG": 84,
+    "BA": 76,
+    "MA": 64,
+    "AL": 63,
+    "SP": 63,
+    "GO": 63,
+    "RJ": 58,
+    "MS": 56,
+    "SC": 56,
+    "PE": 50,
+    "PR": 38,
+    "PA": 38,
+    "ES": 38,
+    "CE": 27
    },
    "cidades": [],
    "paises": {
@@ -487,7 +487,7 @@
     "GB": 15
    },
    "termo": "vaso autoirrigável",
-   "atualizado": "2026-12-13",
+   "atualizado": "2026-12-18",
    "termo_mundo": "self watering planter",
    "atualizado_mundo": "2026-12-16"
   },
@@ -2451,241 +2451,233 @@
    "cidades": [],
    "paises": {
     "SH": 100,
-    "IE": 55,
-    "AU": 53,
-    "GB": 48,
-    "NZ": 39,
-    "US": 29,
-    "CA": 26,
-    "CY": 25,
-    "ZA": 13,
-    "GH": 12,
-    "SG": 10,
-    "HK": 9,
+    "AU": 58,
+    "IE": 54,
+    "GB": 50,
+    "NZ": 45,
+    "US": 30,
+    "CA": 27,
+    "CY": 26,
+    "ZA": 15,
+    "GH": 13,
+    "SG": 11,
+    "HK": 10,
     "AE": 9,
     "NO": 7,
-    "PH": 7,
-    "GR": 7,
     "NG": 7,
     "CH": 7,
+    "GR": 7,
+    "PH": 7,
     "DK": 7,
-    "NL": 6,
+    "NL": 7,
     "KE": 6,
     "FI": 6,
     "SE": 6,
-    "MY": 5,
+    "MY": 6,
     "BE": 5,
     "DE": 5,
-    "CL": 4,
-    "AT": 4,
-    "PT": 4,
-    "HU": 4,
-    "RO": 4,
+    "HU": 5,
+    "AT": 5,
+    "CL": 5,
+    "PT": 5,
     "CZ": 4,
     "ES": 4,
+    "RO": 4,
     "IT": 3,
-    "MX": 3,
     "PL": 3,
+    "MX": 3,
     "PK": 3,
-    "BD": 2,
     "FR": 2,
     "IN": 2,
     "TH": 2,
     "AR": 2,
     "BR": 2,
+    "BD": 2,
     "SA": 2,
     "ID": 2,
     "VN": 2,
     "CO": 2,
-    "PE": 1,
     "EG": 1,
-    "KR": 1,
     "TR": 1
    },
    "termo": "decoração de páscoa",
    "atualizado": "2026-12-17",
    "termo_mundo": "easter",
-   "atualizado_mundo": "2026-12-12"
+   "atualizado_mundo": "2026-12-18"
   },
   "Carros e motos": {
    "estados": {},
    "cidades": [],
    "paises": {
+    "MY": 100,
     "US": 100,
-    "NZ": 94,
-    "MY": 94,
-    "IE": 82,
     "AU": 82,
-    "NL": 70,
-    "AE": 64,
+    "NZ": 70,
+    "NL": 64,
+    "CA": 58,
     "GB": 58,
-    "CA": 52,
+    "AE": 52,
     "ZA": 41,
-    "PH": 35,
     "IN": 35,
-    "DE": 17,
-    "SH": 5
+    "PH": 29,
+    "DE": 17
    },
    "termo": "acessório para carro 3d",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "car accessory",
-   "atualizado_mundo": "2026-12-12"
+   "atualizado_mundo": "2026-12-18"
   },
   "Presentes personalizados": {
    "estados": {
     "RS": 100,
-    "SC": 91,
-    "MT": 81,
-    "SP": 74,
-    "PR": 67,
-    "MG": 67,
-    "RJ": 62,
-    "DF": 62,
-    "MS": 57,
-    "BA": 52,
-    "GO": 46,
+    "SC": 92,
+    "SP": 82,
+    "MT": 80,
+    "MG": 74,
+    "PR": 73,
+    "RJ": 71,
+    "MS": 67,
+    "DF": 66,
+    "GO": 55,
+    "BA": 51,
     "ES": 46,
-    "PE": 40,
-    "CE": 39,
-    "PA": 29,
-    "AC": 10,
-    "SE": 10,
-    "PB": 10,
-    "AL": 9,
-    "PI": 9,
-    "RO": 8,
-    "TO": 7,
-    "RN": 6,
+    "PA": 42,
+    "CE": 41,
+    "PE": 38,
+    "SE": 12,
+    "PB": 11,
+    "AL": 10,
+    "RN": 8,
+    "PI": 7,
+    "RO": 7,
+    "TO": 6,
     "MA": 6,
-    "AM": 4
+    "AM": 3
    },
    "cidades": [],
    "paises": {
     "NL": 100,
-    "SH": 36,
-    "US": 36,
+    "US": 41,
+    "SH": 33,
     "DE": 24,
-    "CA": 18,
-    "GB": 12,
-    "IE": 12,
-    "PH": 9,
-    "HU": 8,
-    "SG": 8,
-    "GR": 7,
-    "AU": 7,
+    "CA": 22,
+    "IE": 14,
+    "GB": 13,
+    "PH": 10,
+    "SG": 10,
+    "AE": 9,
+    "GR": 8,
+    "AU": 8,
+    "NZ": 7,
+    "HU": 7,
     "RO": 7,
-    "AE": 7,
+    "DK": 7,
     "IN": 6,
-    "CZ": 5,
+    "ZA": 6,
+    "BE": 5,
     "PT": 5,
-    "ZA": 4,
-    "AT": 4,
-    "BE": 3,
+    "CH": 3,
     "IT": 3,
-    "VN": 2,
     "PK": 2,
+    "VN": 2,
     "PL": 1,
     "FR": 1,
     "ES": 1
    },
    "termo": "presente personalizado",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "personalized gift",
-   "atualizado_mundo": "2026-12-12"
+   "atualizado_mundo": "2026-12-18"
   },
   "Geek: Anime e mangá": {
    "estados": {
-    "SP": 100
+    "SP": 100,
+    "MT": 50
    },
    "cidades": [],
    "paises": {
     "MM": 100,
-    "PH": 85,
-    "AU": 76,
-    "MY": 75,
-    "US": 73,
-    "SG": 69,
-    "NZ": 57,
-    "CA": 53,
-    "GB": 51,
-    "NL": 50,
-    "DK": 41,
-    "VN": 41,
-    "SE": 35,
-    "IN": 32,
-    "AE": 32,
-    "FI": 30,
-    "HU": 30,
-    "CZ": 30,
-    "LK": 26,
-    "PT": 26,
-    "TH": 26,
-    "SK": 26,
-    "IT": 26,
-    "DE": 26,
-    "IE": 25,
-    "ID": 25,
-    "AT": 23,
-    "NO": 23,
+    "PH": 75,
+    "AU": 73,
+    "MY": 72,
+    "US": 70,
+    "SG": 60,
+    "NZ": 54,
+    "CA": 50,
+    "GB": 49,
+    "NL": 44,
+    "DK": 40,
+    "VN": 32,
+    "CZ": 32,
+    "SE": 29,
+    "AE": 29,
+    "IN": 29,
+    "NO": 29,
+    "FI": 29,
+    "SK": 27,
+    "HU": 26,
+    "IT": 24,
+    "TH": 24,
+    "DE": 24,
+    "IE": 24,
+    "PT": 22,
+    "ID": 21,
+    "PK": 21,
     "PL": 21,
-    "BD": 21,
-    "PK": 19,
-    "CH": 17,
-    "BR": 17,
+    "AT": 19,
+    "HK": 18,
+    "BD": 16,
+    "CH": 16,
     "BE": 16,
-    "ZA": 16,
-    "PE": 16,
-    "GR": 14,
-    "SA": 14,
+    "BR": 16,
     "JP": 14,
-    "IL": 14,
-    "UA": 12,
-    "CL": 10,
-    "MN": 10,
-    "MX": 10,
+    "GR": 13,
+    "CL": 13,
+    "ZA": 13,
+    "UA": 13,
+    "SA": 11,
+    "PE": 9,
+    "MX": 9,
+    "ES": 8,
     "RU": 8,
-    "KR": 8,
-    "TR": 7,
-    "FR": 7,
-    "ES": 7,
-    "AR": 5,
-    "EG": 5,
-    "NP": 5,
-    "RS": 3,
-    "CN": 3,
+    "TR": 6,
+    "AR": 6,
+    "KR": 6,
+    "FR": 6,
+    "EG": 6,
+    "RS": 4,
+    "CO": 4,
     "IR": 3,
-    "HR": 1,
-    "IQ": 1
+    "LK": 3
    },
    "termo": "decoração anime",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "anime figure",
-   "atualizado_mundo": "2026-12-12"
+   "atualizado_mundo": "2026-12-18"
   },
   "Geek: Games e consoles": {
    "estados": {
-    "BA": 100,
-    "RJ": 63,
-    "SP": 54,
-    "SC": 9,
-    "RS": 9,
-    "PE": 9
+    "RJ": 100,
+    "SP": 66,
+    "MG": 55,
+    "DF": 11,
+    "RS": 11,
+    "SC": 11
    },
    "cidades": [],
    "paises": {
-    "GB": 100,
-    "US": 100,
-    "CA": 100
+    "AU": 100,
+    "GB": 50,
+    "US": 50
    },
    "termo": "decoração gamer",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "game controller holder",
-   "atualizado_mundo": "2026-12-12"
+   "atualizado_mundo": "2026-12-18"
   },
   "Geek: Filmes e séries": {
    "estados": {
-    "DF": 100,
-    "SP": 4
+    "SP": 100
    },
    "cidades": [],
    "paises": {
@@ -2694,14 +2686,14 @@
     "AU": 57,
     "GB": 50,
     "NL": 28,
-    "PH": 21,
-    "DE": 7,
-    "IN": 7
+    "PH": 14,
+    "IN": 7,
+    "DE": 7
    },
    "termo": "decoração geek",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "movie prop",
-   "atualizado_mundo": "2026-12-12"
+   "atualizado_mundo": "2026-12-18"
   },
   "Geek: Super-heróis": {
    "estados": {},
@@ -2765,16 +2757,14 @@
     "JP": 1
    },
    "termo": "decoração super-herói",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "superhero",
    "atualizado_mundo": "2026-12-13"
   },
   "Geek: Cosplay e réplicas": {
    "estados": {
-    "PR": 100,
-    "SP": 62,
-    "SE": 37,
-    "CE": 12
+    "RS": 100,
+    "SP": 57
    },
    "cidades": [],
    "paises": {
@@ -2786,7 +2776,7 @@
     "CA": 21
    },
    "termo": "cosplay 3d",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "cosplay prop",
    "atualizado_mundo": "2026-12-13"
   },
@@ -2797,7 +2787,7 @@
     "GB": 100
    },
    "termo": "expositor de funko",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "figure display stand",
    "atualizado_mundo": "2026-12-13"
   },
@@ -2814,7 +2804,7 @@
     "IN": 33
    },
    "termo": "luminária geek",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "character lamp",
    "atualizado_mundo": "2026-12-13"
   },
@@ -2891,7 +2881,7 @@
     "JP": 3
    },
    "termo": "quadro pixel art",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "pixel art",
    "atualizado_mundo": "2026-12-13"
   },
@@ -2906,13 +2896,14 @@
     "CA": 50
    },
    "termo": "decoração espacial",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "science decor",
    "atualizado_mundo": "2026-12-13"
   },
   "Profissão: Odontologia": {
    "estados": {
-    "SP": 100
+    "MG": 100,
+    "SP": 60
    },
    "cidades": [],
    "paises": {
@@ -2966,27 +2957,24 @@
     "JP": 2
    },
    "termo": "presente para dentista",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "tooth",
    "atualizado_mundo": "2026-12-13"
   },
   "Profissão: Medicina": {
    "estados": {
-    "ES": 100,
-    "GO": 64,
-    "BA": 42,
-    "MG": 42,
-    "SP": 35,
-    "RJ": 32,
-    "PR": 28,
-    "MS": 10,
-    "RN": 7,
-    "PA": 3,
-    "CE": 3,
-    "MA": 3,
-    "RS": 3,
-    "PE": 3,
-    "SC": 3
+    "BA": 100,
+    "MG": 100,
+    "SP": 76,
+    "RJ": 69,
+    "RS": 69,
+    "PR": 61,
+    "ES": 7,
+    "PA": 7,
+    "PE": 7,
+    "MA": 7,
+    "CE": 7,
+    "DF": 7
    },
    "cidades": [],
    "paises": {
@@ -3038,14 +3026,14 @@
     "MX": 1
    },
    "termo": "presente para médico",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "stethoscope",
    "atualizado_mundo": "2026-12-13"
   },
   "Profissão: Enfermagem": {
    "estados": {
-    "RR": 100,
-    "RS": 3
+    "SP": 100,
+    "SC": 50
    },
    "cidades": [],
    "paises": {
@@ -3093,7 +3081,7 @@
     "JP": 1
    },
    "termo": "presente para enfermeira",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "nurse",
    "atualizado_mundo": "2026-12-13"
   },
@@ -3165,14 +3153,12 @@
     "JP": 4
    },
    "termo": "presente para psicóloga",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "brain",
    "atualizado_mundo": "2026-12-13"
   },
   "Profissão: Fisioterapia": {
-   "estados": {
-    "PA": 100
-   },
+   "estados": {},
    "cidades": [],
    "paises": {
     "US": 100,
@@ -3226,7 +3212,7 @@
     "JP": 2
    },
    "termo": "presente para fisioterapeuta",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-18",
    "termo_mundo": "spine",
    "atualizado_mundo": "2026-12-13"
   },
@@ -4501,21 +4487,11 @@
   }
  },
  "subindo": {
-  "atualizado": "2026-12-17",
+  "atualizado": "2026-12-18",
   "termos": [
    {
-    "busca": "tripo",
-    "alta": "Mais 200%",
-    "base": "impressão 3d"
-   },
-   {
-    "busca": "snapmaker u1",
-    "alta": "Mais 120%",
-    "base": "impressão 3d"
-   },
-   {
     "busca": "caneta de impressão 3d",
-    "alta": "Mais 70%",
+    "alta": "Mais 50%",
     "base": "impressão 3d"
    },
    {
@@ -4534,102 +4510,102 @@
     "base": "decoração"
    },
    {
-    "busca": "presepio de natal",
+    "busca": "decoração de natal para imprimir",
     "alta": "Aumento repentino",
     "base": "decoração"
    },
    {
-    "busca": "decoração de natal para imprimir",
-    "alta": "Mais 4.300%",
-    "base": "decoração"
-   },
-   {
     "busca": "decoração natal são paulo",
-    "alta": "Mais 3.900%",
+    "alta": "Mais 2.900%",
     "base": "decoração"
    },
    {
     "busca": "decoração de natal sp",
-    "alta": "Mais 2.700%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração novembro azul",
-    "alta": "Mais 1.800%",
+    "alta": "Mais 2.250%",
     "base": "decoração"
    },
    {
     "busca": "decoração de natal porta",
-    "alta": "Mais 1.600%",
+    "alta": "Mais 2.150%",
     "base": "decoração"
    },
    {
-    "busca": "decoração ano novo 2027",
-    "alta": "Mais 1.500%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração natal simples",
-    "alta": "Mais 1.400%",
-    "base": "decoração"
-   },
-   {
-    "busca": "ideias de decoração de natal",
-    "alta": "Mais 1.400%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração de mesa de natal",
-    "alta": "Mais 1.300%",
-    "base": "decoração"
-   },
-   {
-    "busca": "natal decoração",
-    "alta": "Mais 1.300%",
-    "base": "decoração"
-   },
-   {
-    "busca": "papai noel decoração",
-    "alta": "Mais 1.250%",
+    "busca": "decoração novembro azul",
+    "alta": "Mais 1.650%",
     "base": "decoração"
    },
    {
     "busca": "decoração de natal simples",
-    "alta": "Mais 1.200%",
+    "alta": "Mais 1.450%",
     "base": "decoração"
    },
    {
-    "busca": "kit decoração de natal",
-    "alta": "Mais 1.200%",
+    "busca": "ideias de decoração de natal",
+    "alta": "Mais 1.350%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração natal simples",
+    "alta": "Mais 1.300%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração natal",
+    "alta": "Mais 1.250%",
     "base": "decoração"
    },
    {
     "busca": "decoração de natal",
-    "alta": "Mais 1.050%",
+    "alta": "Mais 1.200%",
     "base": "decoração"
    },
    {
     "busca": "decoração de natal externa",
-    "alta": "Mais 1.000%",
+    "alta": "Mais 1.200%",
     "base": "decoração"
    },
    {
-    "busca": "decoração arvore de natal",
+    "busca": "natal",
+    "alta": "Mais 1.200%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração de mesa de natal",
+    "alta": "Mais 1.150%",
+    "base": "decoração"
+   },
+   {
+    "busca": "kit decoração de natal",
+    "alta": "Mais 1.150%",
+    "base": "decoração"
+   },
+   {
+    "busca": "papai noel decoração",
+    "alta": "Mais 1.050%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração black friday",
+    "alta": "Mais 950%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração de natal simples e bonita",
     "alta": "Mais 900%",
     "base": "decoração"
    },
    {
-    "busca": "decoração de arvore de natal",
+    "busca": "decoração confraternização",
     "alta": "Mais 850%",
     "base": "decoração"
    },
    {
-    "busca": "decoração árvore de natal",
-    "alta": "Mais 800%",
+    "busca": "decoração ano novo",
+    "alta": "Mais 850%",
     "base": "decoração"
    },
    {
-    "busca": "decoração de árvore de natal",
+    "busca": "decoração arvore de natal",
     "alta": "Mais 800%",
     "base": "decoração"
    },
@@ -4639,8 +4615,8 @@
     "base": "decoração"
    },
    {
-    "busca": "decoração ano novo",
-    "alta": "Mais 750%",
+    "busca": "decoração de arvore de natal",
+    "alta": "Mais 800%",
     "base": "decoração"
    }
   ]
