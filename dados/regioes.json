@@ -696,27 +696,27 @@
   "Lembrancinhas": {
    "estados": {
     "PI": 100,
-    "RJ": 75,
-    "MG": 75,
-    "ES": 74,
-    "PB": 72,
-    "BA": 72,
-    "DF": 68,
-    "PE": 67,
-    "AL": 67,
-    "SP": 64,
-    "MS": 62,
-    "MT": 56,
-    "CE": 52,
-    "GO": 52,
-    "MA": 50,
-    "SC": 48,
-    "PR": 41,
-    "PA": 37,
-    "RS": 36,
-    "SE": 8,
-    "RN": 5,
-    "AM": 2
+    "AL": 83,
+    "RJ": 82,
+    "PE": 80,
+    "MG": 76,
+    "BA": 75,
+    "DF": 73,
+    "MS": 72,
+    "SP": 70,
+    "PB": 61,
+    "ES": 58,
+    "CE": 58,
+    "MT": 57,
+    "AM": 57,
+    "GO": 55,
+    "SC": 51,
+    "RS": 45,
+    "MA": 45,
+    "PR": 45,
+    "PA": 44,
+    "RN": 8,
+    "SE": 5
    },
    "cidades": [],
    "paises": {
@@ -740,7 +740,7 @@
     "FR": 1
    },
    "termo": "lembrancinha personalizada",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "party favor",
    "atualizado_mundo": "2026-12-16"
   },
@@ -825,29 +825,29 @@
   "Casamento": {
    "estados": {
     "MT": 100,
-    "ES": 94,
-    "MS": 90,
-    "MG": 71,
-    "BA": 67,
-    "DF": 61,
-    "PE": 55,
-    "SP": 51,
-    "CE": 48,
-    "GO": 44,
-    "PR": 42,
-    "RJ": 40,
-    "PA": 38,
-    "SC": 34,
-    "RS": 19,
-    "TO": 11,
-    "AL": 9,
-    "SE": 9,
-    "RO": 9,
-    "PI": 7,
-    "PB": 5,
-    "AM": 3,
+    "ES": 80,
+    "MS": 80,
+    "AL": 76,
+    "MG": 55,
+    "BA": 53,
+    "PB": 50,
+    "DF": 44,
+    "CE": 43,
+    "PE": 40,
+    "SP": 40,
+    "RJ": 30,
+    "PR": 29,
+    "SC": 18,
+    "RS": 13,
+    "TO": 7,
+    "RO": 6,
+    "SE": 6,
+    "PI": 4,
+    "GO": 4,
     "RN": 3,
-    "MA": 1
+    "AM": 1,
+    "MA": 1,
+    "PA": 1
    },
    "cidades": [],
    "paises": {
@@ -859,25 +859,24 @@
     "CA": 25
    },
    "termo": "porta aliança",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "wedding ring box",
    "atualizado_mundo": "2026-12-16"
   },
   "Chá de bebê e maternidade": {
    "estados": {
-    "PB": 100,
-    "MG": 42,
-    "PE": 37,
-    "GO": 37,
-    "SP": 29,
-    "BA": 24,
-    "PR": 22,
-    "RJ": 22,
-    "PI": 5,
-    "RN": 5,
-    "AL": 3,
-    "DF": 1,
-    "CE": 1
+    "PE": 100,
+    "MG": 95,
+    "GO": 95,
+    "SP": 76,
+    "BA": 57,
+    "PR": 57,
+    "RJ": 52,
+    "PB": 14,
+    "AL": 14,
+    "RN": 14,
+    "DF": 4,
+    "CE": 4
    },
    "cidades": [],
    "paises": {
@@ -931,37 +930,38 @@
     "BR": 1
    },
    "termo": "lembrancinha maternidade",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "baby shower",
    "atualizado_mundo": "2026-12-16"
   },
   "Porta-joias e bijuterias": {
    "estados": {
     "DF": 100,
-    "SP": 89,
-    "SC": 82,
-    "MG": 71,
+    "SP": 95,
+    "SC": 81,
+    "MG": 77,
+    "RJ": 71,
     "PR": 70,
-    "GO": 70,
-    "RJ": 68,
-    "RN": 68,
-    "AL": 66,
-    "RS": 58,
-    "ES": 57,
-    "PE": 57,
-    "BA": 53,
-    "MS": 53,
-    "PA": 52,
-    "CE": 51,
-    "MT": 48,
-    "AM": 46,
-    "PB": 34,
-    "MA": 28,
-    "AC": 11,
+    "GO": 66,
+    "RN": 66,
+    "RS": 62,
+    "MS": 61,
+    "ES": 61,
+    "AL": 59,
+    "MT": 57,
+    "PI": 55,
+    "BA": 55,
+    "CE": 53,
+    "PB": 53,
+    "PE": 51,
+    "PA": 47,
+    "MA": 37,
+    "RR": 11,
+    "RO": 11,
     "TO": 9,
-    "RO": 8,
+    "AP": 7,
     "SE": 7,
-    "PI": 7
+    "AM": 5
    },
    "cidades": [],
    "paises": {
@@ -975,7 +975,7 @@
     "IN": 4
    },
    "termo": "porta joias",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "jewelry holder",
    "atualizado_mundo": "2026-12-16"
   },
@@ -1023,27 +1023,26 @@
     "MX": 1
    },
    "termo": "brinco 3d",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "earrings",
    "atualizado_mundo": "2026-12-16"
   },
   "Porta-lápis e papelaria": {
    "estados": {
-    "RO": 100,
-    "BA": 25,
-    "PE": 20,
-    "CE": 20,
-    "RJ": 19,
-    "MG": 18,
-    "PR": 13,
-    "SP": 13,
-    "AL": 4,
-    "PB": 3,
-    "RN": 2,
-    "MA": 1,
-    "DF": 1,
-    "SC": 1,
-    "GO": 1
+    "MA": 100,
+    "BA": 76,
+    "PE": 65,
+    "MG": 61,
+    "CE": 57,
+    "RJ": 50,
+    "SP": 42,
+    "PR": 30,
+    "PB": 7,
+    "SC": 3,
+    "RS": 3,
+    "DF": 3,
+    "GO": 3,
+    "PA": 3
    },
    "cidades": [],
    "paises": {
@@ -1094,33 +1093,31 @@
     "JP": 1
    },
    "termo": "porta lápis",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "pen holder",
    "atualizado_mundo": "2026-12-17"
   },
   "Marcadores de página e leitura": {
    "estados": {
-    "AC": 100,
-    "RJ": 20,
-    "PE": 15,
-    "CE": 15,
-    "SP": 14,
-    "BA": 13,
-    "PA": 13,
-    "MG": 13,
-    "SC": 11,
-    "RS": 10,
-    "PR": 9,
-    "RN": 1,
-    "DF": 1,
-    "MA": 1,
-    "ES": 1,
-    "PB": 1,
-    "PI": 1,
-    "AM": 1,
-    "MT": 1,
-    "GO": 1,
-    "MS": 1
+    "RJ": 100,
+    "CE": 91,
+    "DF": 88,
+    "SP": 73,
+    "BA": 73,
+    "MG": 61,
+    "RS": 55,
+    "PR": 50,
+    "SC": 38,
+    "PI": 11,
+    "RN": 8,
+    "MA": 8,
+    "PE": 5,
+    "MT": 5,
+    "GO": 5,
+    "PB": 5,
+    "ES": 5,
+    "PA": 5,
+    "MS": 5
    },
    "cidades": [],
    "paises": {
@@ -1184,36 +1181,36 @@
     "RU": 1
    },
    "termo": "marcador de página",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "bookmark",
    "atualizado_mundo": "2026-12-17"
   },
   "Organizadores de mesa": {
    "estados": {
+    "AL": 100,
     "SP": 100,
-    "RJ": 94,
-    "MG": 88,
-    "ES": 87,
-    "RN": 79,
-    "MS": 77,
-    "DF": 75,
-    "PR": 72,
-    "SC": 70,
-    "PB": 70,
-    "RS": 70,
-    "GO": 62,
-    "PE": 62,
-    "BA": 61,
-    "MT": 59,
-    "MA": 48,
-    "PI": 9,
-    "TO": 7,
+    "ES": 98,
+    "RJ": 92,
+    "MG": 87,
+    "PB": 76,
+    "DF": 72,
+    "SC": 67,
+    "PR": 67,
+    "RS": 65,
+    "BA": 63,
+    "PE": 58,
+    "GO": 54,
+    "CE": 50,
+    "RN": 9,
+    "TO": 9,
     "RO": 7,
-    "CE": 7,
+    "PI": 7,
     "SE": 7,
-    "AM": 5,
-    "AL": 5,
-    "PA": 3
+    "MS": 7,
+    "MT": 5,
+    "PA": 3,
+    "AM": 3,
+    "MA": 3
    },
    "cidades": [],
    "paises": {
@@ -1250,35 +1247,48 @@
     "MX": 2
    },
    "termo": "organizador de mesa",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "desk organizer",
    "atualizado_mundo": "2026-12-17"
   },
   "Organizadores de casa": {
    "estados": {
-    "DF": 100,
-    "SC": 97,
-    "SP": 94,
-    "RS": 86,
-    "MG": 76,
-    "PR": 76,
-    "ES": 76,
-    "RJ": 73,
-    "GO": 73,
-    "PE": 63,
-    "BA": 57,
-    "PA": 57,
-    "CE": 47,
-    "SE": 10,
-    "MS": 10,
-    "PB": 7,
-    "AL": 7,
-    "RN": 7,
-    "AM": 5,
-    "MT": 2,
-    "MA": 2
+    "AL": 100,
+    "SC": 78,
+    "SP": 74,
+    "RS": 66,
+    "GO": 64,
+    "PR": 62,
+    "MG": 60,
+    "PE": 56,
+    "RJ": 54,
+    "DF": 54,
+    "PA": 48,
+    "BA": 42,
+    "SE": 8,
+    "CE": 6,
+    "RN": 6,
+    "PB": 6,
+    "MT": 6,
+    "AM": 6,
+    "ES": 4,
+    "MS": 4,
+    "MA": 4
    },
-   "cidades": [],
+   "cidades": [
+    {
+     "nome": "Belo Horizonte",
+     "valor": 100,
+     "lat": -19.9166813,
+     "lng": -43.9344931
+    },
+    {
+     "nome": "Uberlândia",
+     "valor": 66,
+     "lat": -18.9146078,
+     "lng": -48.2753801
+    }
+   ],
    "paises": {
     "SH": 100,
     "GB": 96,
@@ -1315,41 +1325,84 @@
     "MX": 1
    },
    "termo": "organizador de cabos",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "storage box",
    "atualizado_mundo": "2026-12-17"
   },
   "Suportes (celular, fone, controle)": {
    "estados": {
-    "SP": 100,
-    "DF": 91,
-    "GO": 89,
-    "RN": 89,
-    "CE": 88,
-    "ES": 87,
-    "RJ": 85,
-    "PE": 84,
-    "MG": 82,
-    "PB": 82,
-    "PR": 81,
-    "SC": 79,
-    "RS": 76,
-    "PI": 76,
-    "BA": 73,
-    "AL": 68,
-    "MS": 67,
-    "MA": 66,
-    "SE": 65,
-    "PA": 64,
-    "TO": 64,
-    "MT": 64,
-    "RO": 56,
-    "AM": 52,
-    "RR": 8,
-    "AC": 7,
+    "DF": 100,
+    "GO": 99,
+    "SP": 96,
+    "PE": 93,
+    "RN": 92,
+    "RJ": 92,
+    "PB": 91,
+    "CE": 91,
+    "ES": 89,
+    "PR": 88,
+    "MG": 86,
+    "SC": 85,
+    "MT": 83,
+    "RS": 83,
+    "BA": 82,
+    "AL": 82,
+    "PI": 78,
+    "SE": 72,
+    "MS": 71,
+    "MA": 68,
+    "TO": 68,
+    "PA": 66,
+    "AC": 62,
+    "AM": 60,
+    "RO": 54,
+    "RR": 7,
     "AP": 6
    },
-   "cidades": [],
+   "cidades": [
+    {
+     "nome": "Barbacena",
+     "valor": 100,
+     "lat": -21.2219344,
+     "lng": -43.7706811
+    },
+    {
+     "nome": "Itajubá",
+     "valor": 93,
+     "lat": -22.422971,
+     "lng": -45.4602511
+    },
+    {
+     "nome": "Lagoa Santa",
+     "valor": 90,
+     "lat": -19.6303019,
+     "lng": -43.8983031
+    },
+    {
+     "nome": "Santa Luzia",
+     "valor": 83,
+     "lat": -19.7884002,
+     "lng": -43.9402344
+    },
+    {
+     "nome": "Poços de Caldas",
+     "valor": 56,
+     "lat": -21.7853787,
+     "lng": -46.5619303
+    },
+    {
+     "nome": "Ribeirão das Neves",
+     "valor": 55,
+     "lat": -19.7619024,
+     "lng": -44.0853572
+    },
+    {
+     "nome": "Pouso Alegre",
+     "valor": 55,
+     "lat": -22.2270778,
+     "lng": -45.9393716
+    }
+   ],
    "paises": {
     "SH": 100,
     "AU": 88,
@@ -1393,22 +1446,21 @@
     "JP": 1
    },
    "termo": "suporte para celular",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "phone stand",
    "atualizado_mundo": "2026-12-17"
   },
   "Ganchos e cabideiros": {
    "estados": {
-    "SC": 100,
-    "MG": 85,
-    "SP": 85,
-    "RS": 78,
-    "RJ": 71,
-    "PR": 64,
-    "BA": 64,
-    "RN": 14,
-    "GO": 7,
-    "DF": 7
+    "PR": 100,
+    "SC": 73,
+    "RJ": 73,
+    "SP": 73,
+    "MG": 73,
+    "RS": 60,
+    "DF": 6,
+    "GO": 6,
+    "ES": 6
    },
    "cidades": [],
    "paises": {
@@ -1442,15 +1494,15 @@
     "BR": 1
    },
    "termo": "porta chaves de parede",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "wall hook",
    "atualizado_mundo": "2026-12-17"
   },
   "Prateleiras": {
    "estados": {
-    "CE": 100,
-    "RJ": 60,
-    "SP": 33
+    "RJ": 100,
+    "SP": 55,
+    "MG": 44
    },
    "cidades": [],
    "paises": {
@@ -1486,39 +1538,39 @@
     "FR": 1
    },
    "termo": "prateleira decorativa",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "wall shelf",
    "atualizado_mundo": "2026-12-17"
   },
   "Porta-retratos e molduras": {
    "estados": {
     "PB": 100,
-    "RJ": 93,
-    "SE": 93,
-    "RN": 88,
-    "MG": 88,
-    "DF": 86,
-    "BA": 85,
-    "ES": 82,
-    "SC": 82,
-    "PE": 79,
-    "SP": 73,
-    "PR": 73,
+    "RJ": 90,
+    "DF": 90,
+    "MG": 85,
+    "SE": 85,
+    "RN": 81,
+    "BA": 80,
+    "SC": 80,
+    "ES": 79,
+    "PE": 78,
+    "SP": 74,
     "AL": 72,
-    "CE": 72,
-    "RR": 68,
-    "RS": 67,
-    "GO": 62,
-    "MS": 60,
-    "RO": 58,
-    "PI": 57,
-    "MT": 54,
-    "TO": 52,
-    "MA": 51,
-    "PA": 41,
-    "AM": 41,
+    "PR": 71,
+    "CE": 70,
+    "RS": 68,
+    "PI": 61,
+    "RO": 60,
+    "TO": 58,
+    "GO": 58,
+    "MA": 54,
+    "MT": 51,
+    "MS": 49,
+    "PA": 39,
+    "AM": 35,
     "AC": 7,
-    "AP": 6
+    "RR": 6,
+    "AP": 4
    },
    "cidades": [],
    "paises": {
@@ -1558,7 +1610,7 @@
     "VN": 1
    },
    "termo": "porta retrato",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "photo frame",
    "atualizado_mundo": "2026-12-17"
   },
@@ -1574,35 +1626,35 @@
     "CA": 15
    },
    "termo": "quadro geométrico",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "geometric wall art",
    "atualizado_mundo": "2026-12-17"
   },
   "Relógios de parede": {
    "estados": {
     "MG": 100,
-    "SE": 98,
-    "RJ": 93,
-    "SP": 93,
-    "PE": 92,
-    "GO": 84,
-    "PI": 82,
-    "AL": 81,
-    "PB": 80,
-    "RN": 80,
-    "CE": 80,
-    "SC": 78,
-    "MA": 77,
-    "PR": 75,
+    "RJ": 94,
+    "SP": 92,
+    "PI": 91,
+    "PE": 89,
+    "SE": 80,
+    "GO": 79,
+    "CE": 76,
     "RS": 75,
-    "BA": 65,
-    "MS": 63,
-    "ES": 63,
-    "AM": 60,
-    "MT": 44,
-    "PA": 43,
-    "DF": 38,
-    "RO": 5
+    "SC": 74,
+    "ES": 73,
+    "PR": 70,
+    "BA": 66,
+    "MS": 65,
+    "AM": 65,
+    "MA": 64,
+    "PB": 61,
+    "MT": 60,
+    "RN": 52,
+    "PA": 51,
+    "DF": 41,
+    "AL": 8,
+    "TO": 5
    },
    "cidades": [],
    "paises": {
@@ -1648,35 +1700,35 @@
     "JP": 1
    },
    "termo": "relógio de parede",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "wall clock",
    "atualizado_mundo": "2026-12-17"
   },
   "Porta-velas e aromatizadores": {
    "estados": {
     "SP": 100,
-    "RJ": 81,
-    "SC": 81,
-    "CE": 75,
+    "MS": 96,
+    "RJ": 80,
+    "SC": 76,
+    "PR": 76,
     "MG": 72,
-    "PR": 72,
-    "RS": 70,
-    "ES": 62,
-    "DF": 57,
-    "PA": 55,
-    "GO": 55,
-    "PE": 53,
-    "BA": 53,
-    "PB": 11,
-    "MS": 11,
-    "RN": 11,
-    "AL": 9,
+    "ES": 69,
+    "RS": 69,
+    "DF": 67,
+    "CE": 61,
+    "GO": 58,
+    "PA": 58,
+    "BA": 56,
+    "PE": 52,
+    "MA": 52,
     "SE": 9,
+    "AL": 9,
+    "MT": 9,
+    "PB": 9,
+    "RN": 7,
     "PI": 7,
-    "MT": 7,
-    "TO": 7,
-    "MA": 5,
-    "AM": 5
+    "RO": 7,
+    "AM": 3
    },
    "cidades": [],
    "paises": {
@@ -1713,36 +1765,37 @@
     "MX": 1
    },
    "termo": "porta vela",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "candle holder",
    "atualizado_mundo": "2026-12-17"
   },
   "Bandejas e porta-copos": {
    "estados": {
-    "SC": 100,
     "RS": 100,
+    "SC": 99,
+    "ES": 85,
     "DF": 84,
-    "PR": 83,
-    "SP": 82,
-    "MG": 79,
-    "RJ": 78,
-    "MS": 76,
-    "GO": 75,
-    "RN": 65,
-    "PI": 53,
-    "ES": 51,
+    "SP": 83,
+    "MG": 80,
+    "PR": 79,
+    "RJ": 77,
+    "MS": 75,
+    "RO": 70,
+    "GO": 70,
+    "RN": 60,
+    "PI": 60,
     "BA": 50,
-    "MT": 47,
-    "PE": 47,
-    "PB": 47,
-    "PA": 46,
+    "MT": 49,
+    "AL": 45,
     "CE": 42,
-    "MA": 41,
-    "TO": 10,
-    "AL": 9,
-    "RO": 6,
-    "SE": 6,
-    "AM": 5
+    "PA": 38,
+    "MA": 38,
+    "PB": 36,
+    "PE": 35,
+    "RR": 10,
+    "TO": 7,
+    "SE": 5,
+    "AM": 4
    },
    "cidades": [],
    "paises": {
@@ -1799,7 +1852,7 @@
     "RU": 2
    },
    "termo": "porta copos",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "coaster",
    "atualizado_mundo": "2026-12-17"
   },
@@ -1857,33 +1910,32 @@
     "BR": 1
    },
    "termo": "ímã de geladeira personalizado",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "fridge magnet",
    "atualizado_mundo": "2026-12-17"
   },
   "Cozinha e cortadores": {
    "estados": {
     "PB": 100,
-    "SP": 73,
-    "MG": 63,
-    "RS": 60,
-    "PR": 60,
-    "RJ": 60,
-    "CE": 48,
-    "SC": 46,
-    "PE": 39,
-    "BA": 36,
-    "RO": 17,
-    "DF": 14,
-    "AM": 12,
-    "TO": 12,
-    "MS": 9,
-    "GO": 7,
-    "MT": 7,
-    "AL": 7,
-    "MA": 4,
-    "ES": 4,
-    "RN": 4,
+    "DF": 86,
+    "SP": 86,
+    "RS": 78,
+    "MT": 78,
+    "SC": 75,
+    "PR": 70,
+    "RJ": 67,
+    "CE": 67,
+    "MG": 64,
+    "BA": 62,
+    "PE": 56,
+    "AM": 10,
+    "MS": 10,
+    "RN": 10,
+    "GO": 8,
+    "AL": 8,
+    "SE": 8,
+    "MA": 5,
+    "ES": 5,
     "PA": 2
    },
    "cidades": [],
@@ -1932,7 +1984,7 @@
     "RU": 1
    },
    "termo": "cortador de biscoito",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-21",
    "termo_mundo": "cookie cutter",
    "atualizado_mundo": "2026-12-17"
   },
@@ -4468,25 +4520,40 @@
   }
  },
  "subindo": {
-  "atualizado": "2026-12-20",
+  "atualizado": "2026-12-21",
   "termos": [
    {
-    "busca": "thingverse",
-    "alta": "Mais 110%",
+    "busca": "cults3d",
+    "alta": "Mais 100%",
+    "base": "impressão 3d"
+   },
+   {
+    "busca": "tripo",
+    "alta": "Mais 70%",
     "base": "impressão 3d"
    },
    {
     "busca": "caneta de impressão 3d",
-    "alta": "Mais 70%",
+    "alta": "Mais 40%",
     "base": "impressão 3d"
    },
    {
-    "busca": "impressoes 3d",
-    "alta": "Mais 70%",
-    "base": "impressão 3d"
+    "busca": "decoração de natal para imprimir",
+    "alta": "Aumento repentino",
+    "base": "decoração"
    },
    {
     "busca": "decoração de natal sao paulo",
+    "alta": "Aumento repentino",
+    "base": "decoração"
+   },
+   {
+    "busca": "presepio de natal",
+    "alta": "Aumento repentino",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração de natal são paulo 2026",
     "alta": "Aumento repentino",
     "base": "decoração"
    },
@@ -4501,68 +4568,73 @@
     "base": "decoração"
    },
    {
-    "busca": "decoração de natal são paulo 2026",
+    "busca": "arvore de natal grande",
     "alta": "Aumento repentino",
     "base": "decoração"
    },
    {
     "busca": "decoração natal são paulo",
-    "alta": "Aumento repentino",
+    "alta": "Mais 3.200%",
     "base": "decoração"
    },
    {
-    "busca": "decoração de natal sp",
-    "alta": "Mais 4.550%",
+    "busca": "guirlanda de natal",
+    "alta": "Mais 2.850%",
     "base": "decoração"
    },
    {
     "busca": "decoração novembro azul",
-    "alta": "Mais 3.000%",
+    "alta": "Mais 2.100%",
     "base": "decoração"
    },
    {
-    "busca": "decoração de natal para imprimir",
-    "alta": "Mais 2.900%",
+    "busca": "decoração de ano novo 2027",
+    "alta": "Mais 2.050%",
     "base": "decoração"
    },
    {
     "busca": "decoração de natal porta",
-    "alta": "Mais 1.650%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração simples de natal",
-    "alta": "Mais 1.500%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração de natal barata e criativa",
-    "alta": "Mais 1.400%",
+    "alta": "Mais 1.900%",
     "base": "decoração"
    },
    {
     "busca": "decoração natal simples",
+    "alta": "Mais 1.550%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração de natal sp",
+    "alta": "Mais 1.500%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração simples de natal",
+    "alta": "Mais 1.450%",
+    "base": "decoração"
+   },
+   {
+    "busca": "ideias de decoração de natal",
     "alta": "Mais 1.350%",
     "base": "decoração"
    },
    {
     "busca": "decoração de mesa de natal",
+    "alta": "Mais 1.300%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração de natal",
     "alta": "Mais 1.250%",
     "base": "decoração"
    },
    {
-    "busca": "ideias de decoração de natal",
+    "busca": "decoração natal",
     "alta": "Mais 1.200%",
     "base": "decoração"
    },
    {
-    "busca": "decoração natal",
-    "alta": "Mais 1.150%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração de ano novo 2027",
-    "alta": "Mais 1.150%",
+    "busca": "natal",
+    "alta": "Mais 1.200%",
     "base": "decoração"
    },
    {
@@ -4576,38 +4648,18 @@
     "base": "decoração"
    },
    {
-    "busca": "decoração de natal",
-    "alta": "Mais 1.050%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoracao de natal",
-    "alta": "Mais 1.050%",
-    "base": "decoração"
-   },
-   {
     "busca": "decoração de ano novo",
+    "alta": "Mais 1.000%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração de confraternização",
     "alta": "Mais 950%",
     "base": "decoração"
    },
    {
-    "busca": "decoração ano novo 2027",
-    "alta": "Mais 900%",
-    "base": "decoração"
-   },
-   {
     "busca": "decoração ano novo",
-    "alta": "Mais 850%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração de arvore de natal",
-    "alta": "Mais 800%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração árvore de natal",
-    "alta": "Mais 800%",
+    "alta": "Mais 950%",
     "base": "decoração"
    }
   ]
