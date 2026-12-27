@@ -1637,28 +1637,27 @@
   "Porta-velas e aromatizadores": {
    "estados": {
     "SP": 100,
-    "MS": 96,
-    "RJ": 80,
-    "SC": 76,
-    "PR": 76,
-    "MG": 72,
-    "ES": 69,
-    "RS": 69,
-    "DF": 67,
-    "CE": 61,
-    "GO": 58,
-    "PA": 58,
-    "BA": 56,
-    "PE": 52,
-    "MA": 52,
-    "SE": 9,
-    "AL": 9,
-    "MT": 9,
-    "PB": 9,
-    "RN": 7,
+    "RJ": 85,
+    "DF": 85,
+    "RS": 78,
+    "MS": 73,
+    "PR": 73,
+    "SC": 69,
+    "MG": 69,
+    "GO": 64,
+    "PE": 64,
+    "ES": 58,
+    "BA": 55,
+    "CE": 46,
+    "PA": 42,
+    "AL": 8,
+    "SE": 7,
+    "MT": 7,
     "PI": 7,
-    "RO": 7,
-    "AM": 3
+    "RN": 7,
+    "AM": 5,
+    "PB": 5,
+    "MA": 3
    },
    "cidades": [],
    "paises": {
@@ -1698,37 +1697,36 @@
     "TR": 1
    },
    "termo": "porta vela",
-   "atualizado": "2026-12-21",
+   "atualizado": "2026-12-27",
    "termo_mundo": "candle holder",
    "atualizado_mundo": "2026-12-23"
   },
   "Bandejas e porta-copos": {
    "estados": {
-    "RS": 100,
-    "SC": 99,
-    "ES": 85,
+    "SC": 100,
+    "RS": 99,
     "DF": 84,
-    "SP": 83,
-    "MG": 80,
-    "PR": 79,
-    "RJ": 77,
-    "MS": 75,
-    "RO": 70,
+    "SP": 84,
+    "PR": 81,
+    "MG": 76,
+    "RJ": 75,
+    "MS": 70,
     "GO": 70,
-    "RN": 60,
-    "PI": 60,
-    "BA": 50,
-    "MT": 49,
-    "AL": 45,
-    "CE": 42,
-    "PA": 38,
-    "MA": 38,
-    "PB": 36,
-    "PE": 35,
-    "RR": 10,
-    "TO": 7,
-    "SE": 5,
-    "AM": 4
+    "RN": 66,
+    "MT": 53,
+    "ES": 50,
+    "PE": 47,
+    "BA": 46,
+    "PI": 44,
+    "CE": 41,
+    "PA": 40,
+    "PB": 38,
+    "MA": 34,
+    "RO": 9,
+    "TO": 6,
+    "AL": 5,
+    "SE": 4,
+    "AM": 2
    },
    "cidades": [],
    "paises": {
@@ -1785,7 +1783,7 @@
     "RU": 2
    },
    "termo": "porta copos",
-   "atualizado": "2026-12-21",
+   "atualizado": "2026-12-27",
    "termo_mundo": "coaster",
    "atualizado_mundo": "2026-12-23"
   },
@@ -1841,33 +1839,31 @@
     "BR": 1
    },
    "termo": "ímã de geladeira personalizado",
-   "atualizado": "2026-12-21",
+   "atualizado": "2026-12-27",
    "termo_mundo": "fridge magnet",
    "atualizado_mundo": "2026-12-23"
   },
   "Cozinha e cortadores": {
    "estados": {
-    "PB": 100,
-    "DF": 86,
-    "SP": 86,
-    "RS": 78,
-    "MT": 78,
-    "SC": 75,
-    "PR": 70,
-    "RJ": 67,
-    "CE": 67,
-    "MG": 64,
-    "BA": 62,
-    "PE": 56,
-    "AM": 10,
-    "MS": 10,
-    "RN": 10,
-    "GO": 8,
-    "AL": 8,
-    "SE": 8,
-    "MA": 5,
-    "ES": 5,
-    "PA": 2
+    "AL": 100,
+    "SP": 56,
+    "RS": 54,
+    "PR": 52,
+    "MT": 50,
+    "MG": 47,
+    "SC": 45,
+    "CE": 42,
+    "RJ": 40,
+    "GO": 40,
+    "PE": 38,
+    "BA": 22,
+    "DF": 7,
+    "PB": 7,
+    "MS": 5,
+    "RN": 5,
+    "AM": 3,
+    "ES": 1,
+    "PA": 1
    },
    "cidades": [],
    "paises": {
@@ -1916,36 +1912,37 @@
     "RU": 1
    },
    "termo": "cortador de biscoito",
-   "atualizado": "2026-12-21",
+   "atualizado": "2026-12-27",
    "termo_mundo": "cookie cutter",
    "atualizado_mundo": "2026-12-23"
   },
   "Banheiro": {
    "estados": {
     "SP": 100,
-    "MG": 98,
+    "MG": 96,
     "RJ": 96,
-    "SC": 94,
-    "PR": 93,
+    "SC": 95,
+    "PR": 95,
     "DF": 90,
-    "RS": 88,
-    "ES": 78,
-    "GO": 71,
-    "MS": 71,
-    "MT": 66,
-    "BA": 66,
-    "PE": 61,
-    "AL": 60,
-    "SE": 58,
-    "RN": 54,
-    "RO": 49,
-    "PB": 45,
-    "MA": 42,
-    "CE": 41,
-    "AM": 41,
-    "PI": 39,
-    "PA": 31,
-    "TO": 5
+    "TO": 89,
+    "RS": 89,
+    "ES": 86,
+    "MT": 77,
+    "GO": 74,
+    "MS": 70,
+    "BA": 63,
+    "SE": 63,
+    "PE": 58,
+    "RN": 58,
+    "PB": 54,
+    "AL": 51,
+    "MA": 48,
+    "CE": 43,
+    "PI": 42,
+    "AM": 34,
+    "PA": 30,
+    "AC": 6,
+    "RO": 3
    },
    "cidades": [],
    "paises": {
@@ -1980,35 +1977,34 @@
     "TR": 1
    },
    "termo": "saboneteira",
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-27",
    "termo_mundo": "soap dish",
    "atualizado_mundo": "2026-12-23"
   },
   "Bar e vinho": {
    "estados": {
-    "SE": 100,
-    "SC": 77,
-    "SP": 77,
-    "RJ": 74,
-    "PR": 74,
-    "MG": 74,
-    "AL": 73,
-    "DF": 70,
-    "ES": 67,
-    "MS": 64,
-    "GO": 61,
-    "PB": 59,
-    "MT": 53,
-    "CE": 52,
-    "BA": 52,
-    "RS": 52,
-    "PE": 49,
-    "RN": 16,
-    "TO": 8,
-    "AM": 5,
-    "PI": 5,
-    "MA": 2,
-    "PA": 2
+    "GO": 100,
+    "SC": 91,
+    "SP": 91,
+    "RJ": 89,
+    "PR": 87,
+    "DF": 85,
+    "MG": 84,
+    "PB": 84,
+    "ES": 71,
+    "MT": 70,
+    "RS": 59,
+    "BA": 59,
+    "CE": 59,
+    "PE": 56,
+    "SE": 17,
+    "RN": 15,
+    "AL": 15,
+    "MS": 8,
+    "PI": 7,
+    "AM": 7,
+    "MA": 3,
+    "PA": 3
    },
    "cidades": [],
    "paises": {
@@ -2034,7 +2030,7 @@
     "IT": 2
    },
    "termo": "porta vinho",
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-27",
    "termo_mundo": "wine holder",
    "atualizado_mundo": "2026-12-23"
   },
@@ -2042,7 +2038,7 @@
    "estados": {
     "MG": 100,
     "SP": 28,
-    "PA": 14
+    "PA": 28
    },
    "cidades": [],
    "paises": {
@@ -2096,7 +2092,7 @@
     "JP": 1
    },
    "termo": "cofrinho personalizado",
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-27",
    "termo_mundo": "piggy bank",
    "atualizado_mundo": "2026-12-23"
   },
@@ -4291,116 +4287,115 @@
   },
   "Personalizado: Papelaria e convites": {
    "estados": {
-    "CE": 100,
-    "MG": 81,
-    "RJ": 68,
-    "PR": 62,
-    "SP": 31,
-    "RN": 12,
-    "PA": 6
+    "MT": 100,
+    "MG": 46,
+    "RS": 42,
+    "PR": 38,
+    "RJ": 34,
+    "SP": 26,
+    "PA": 3
    },
    "cidades": [],
    "paises": {},
    "termo": "convite personalizado",
-   "atualizado": "2026-12-22"
+   "atualizado": "2026-12-27"
   },
   "Personalizado: Embalagens e kits": {
    "estados": {
     "MG": 100,
-    "ES": 96,
-    "PI": 93,
-    "PE": 89,
-    "PA": 87,
-    "BA": 87,
-    "SE": 85,
-    "AL": 84,
-    "RJ": 82,
-    "RN": 77,
-    "MT": 75,
-    "GO": 75,
-    "PB": 75,
-    "RO": 74,
-    "MA": 74,
-    "CE": 73,
-    "SC": 72,
-    "SP": 72,
-    "DF": 68,
-    "PR": 67,
-    "TO": 62,
-    "RS": 55,
-    "MS": 53,
-    "AM": 44,
-    "AP": 6,
-    "AC": 5
+    "ES": 95,
+    "PE": 88,
+    "MT": 86,
+    "BA": 86,
+    "PA": 85,
+    "RJ": 83,
+    "PB": 83,
+    "PI": 82,
+    "SC": 80,
+    "GO": 79,
+    "SE": 79,
+    "CE": 78,
+    "AL": 78,
+    "RN": 76,
+    "SP": 75,
+    "PR": 70,
+    "MA": 69,
+    "RO": 68,
+    "TO": 66,
+    "DF": 66,
+    "RS": 58,
+    "MS": 57,
+    "AM": 42,
+    "AC": 6,
+    "AP": 6
    },
    "cidades": [],
    "paises": {},
    "termo": "caixa personalizada",
-   "atualizado": "2026-12-22"
+   "atualizado": "2026-12-27"
   },
   "Personalizado: Festas e eventos": {
    "estados": {
     "RJ": 100,
-    "SP": 100,
-    "PA": 20
+    "SP": 80
    },
    "cidades": [],
    "paises": {},
    "termo": "kit festa personalizado",
-   "atualizado": "2026-12-22"
+   "atualizado": "2026-12-27"
   },
   "Personalizado: Corte a laser e MDF": {
    "estados": {
-    "SC": 100,
-    "CE": 70,
-    "GO": 62,
-    "SP": 62,
-    "MG": 62,
-    "RJ": 58,
-    "PR": 58,
+    "GO": 100,
+    "SC": 90,
+    "PE": 81,
+    "BA": 77,
+    "PR": 77,
+    "CE": 72,
+    "SP": 68,
+    "RJ": 68,
+    "MG": 68,
     "RS": 54,
-    "BA": 45,
-    "PI": 12,
-    "PB": 8,
-    "PA": 4,
-    "PE": 4
+    "PB": 9,
+    "DF": 4,
+    "PA": 4
    },
    "cidades": [],
    "paises": {},
    "termo": "mdf personalizado",
-   "atualizado": "2026-12-22"
+   "atualizado": "2026-12-27"
   },
   "Personalizado: Sublimação": {
    "estados": {
     "BA": 100,
-    "SP": 87,
-    "MG": 75,
-    "RJ": 75
+    "MG": 100,
+    "RJ": 87,
+    "SP": 87
    },
    "cidades": [],
    "paises": {},
    "termo": "sublimação personalizada",
-   "atualizado": "2026-12-22"
+   "atualizado": "2026-12-27"
   },
   "Personalizado: Bordado": {
    "estados": {
     "SP": 100,
     "SC": 73,
-    "MG": 73,
-    "BA": 65,
+    "RS": 65,
+    "MG": 65,
     "RJ": 60,
-    "RS": 52,
-    "PR": 43,
+    "BA": 56,
+    "PR": 47,
     "ES": 8,
+    "MS": 8,
     "DF": 4,
-    "GO": 4,
     "CE": 4,
-    "PE": 4
+    "GO": 4
    },
    "cidades": [],
    "paises": {},
    "termo": "bordado personalizado",
-   "atualizado": "2026-12-22"
+   "atualizado": "2026-12-27"
   },
   "Personalizado: Logo e identidade visual": {
    "estados": {
@@ -4428,17 +4423,22 @@
   }
  },
  "subindo": {
-  "atualizado": "2026-12-26",
+  "atualizado": "2026-12-27",
   "termos": [
    {
     "busca": "caneta de impressão 3d",
-    "alta": "Mais 80%",
+    "alta": "Mais 70%",
     "base": "impressão 3d"
    },
    {
     "busca": "cults3d",
-    "alta": "Mais 40%",
+    "alta": "Mais 50%",
     "base": "impressão 3d"
+   },
+   {
+    "busca": "decoração de natal para imprimir",
+    "alta": "Aumento repentino",
+    "base": "decoração"
    },
    {
     "busca": "decoração de natal sao paulo",
@@ -4461,42 +4461,47 @@
     "base": "decoração"
    },
    {
-    "busca": "decoração reveillon 2027",
-    "alta": "Mais 4.200%",
-    "base": "decoração"
-   },
-   {
     "busca": "decoração natal são paulo",
-    "alta": "Mais 3.450%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração de natal para imprimir",
-    "alta": "Mais 3.250%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração de ano novo 2027",
-    "alta": "Mais 2.650%",
+    "alta": "Mais 3.850%",
     "base": "decoração"
    },
    {
     "busca": "decoração de natal sp",
-    "alta": "Mais 2.350%",
+    "alta": "Mais 2.850%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração de ano novo 2027",
+    "alta": "Mais 2.000%",
     "base": "decoração"
    },
    {
     "busca": "decoração natal simples",
-    "alta": "Mais 1.700%",
+    "alta": "Mais 1.600%",
     "base": "decoração"
    },
    {
-    "busca": "decoração de natal simples",
+    "busca": "ideias de decoração de natal",
     "alta": "Mais 1.550%",
     "base": "decoração"
    },
    {
-    "busca": "novembro azul decoração",
+    "busca": "guirlanda de natal",
+    "alta": "Mais 1.550%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração simples de natal",
+    "alta": "Mais 1.500%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração novembro azul",
+    "alta": "Mais 1.450%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração ano novo 2027",
     "alta": "Mais 1.350%",
     "base": "decoração"
    },
@@ -4507,7 +4512,7 @@
    },
    {
     "busca": "decoração mesa natal",
-    "alta": "Mais 1.200%",
+    "alta": "Mais 1.250%",
     "base": "decoração"
    },
    {
@@ -4517,32 +4522,27 @@
    },
    {
     "busca": "decoração de mesa de natal",
-    "alta": "Mais 1.200%",
-    "base": "decoração"
-   },
-   {
-    "busca": "natal decoração",
     "alta": "Mais 1.150%",
     "base": "decoração"
    },
    {
-    "busca": "decoração ano novo 2027",
+    "busca": "natal decoração",
     "alta": "Mais 1.100%",
     "base": "decoração"
    },
    {
     "busca": "decoração de ano novo",
-    "alta": "Mais 1.100%",
-    "base": "decoração"
-   },
-   {
-    "busca": "ideias de decoração de natal",
     "alta": "Mais 1.050%",
     "base": "decoração"
    },
    {
-    "busca": "papai noel decoração",
-    "alta": "Mais 950%",
+    "busca": "decoração black friday",
+    "alta": "Mais 1.000%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração ano novo",
+    "alta": "Mais 1.000%",
     "base": "decoração"
    },
    {
@@ -4556,13 +4556,8 @@
     "base": "decoração"
    },
    {
-    "busca": "decoração ano novo",
+    "busca": "papai noel decoração",
     "alta": "Mais 900%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoracao de natal",
-    "alta": "Mais 800%",
     "base": "decoração"
    }
   ]
