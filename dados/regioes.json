@@ -15,44 +15,44 @@
    },
    "cidades": [],
    "termo_mundo": "lamp",
-   "atualizado_mundo": "2026-12-28",
+   "atualizado_mundo": "2027-01-02",
    "paises": {
     "NL": 100,
-    "GB": 53,
-    "SH": 47,
+    "GB": 50,
+    "SH": 46,
     "BE": 39,
-    "AU": 35,
-    "IE": 35,
-    "NZ": 31,
-    "CA": 27,
-    "EE": 27,
-    "US": 26,
-    "SG": 17,
+    "AU": 36,
+    "IE": 34,
+    "NZ": 30,
+    "US": 28,
+    "CA": 28,
+    "EE": 26,
     "AE": 17,
+    "SG": 16,
+    "DK": 16,
     "SE": 15,
-    "DK": 15,
-    "PL": 14,
     "ZA": 14,
-    "LK": 13,
-    "MY": 12,
+    "PL": 13,
+    "MY": 13,
+    "LK": 12,
     "IN": 12,
     "NO": 12,
     "PH": 10,
-    "FI": 10,
+    "FI": 9,
     "CH": 9,
     "HK": 8,
     "GR": 8,
-    "HU": 8,
+    "HU": 7,
     "KE": 7,
     "NG": 7,
-    "CZ": 6,
     "PT": 6,
+    "CZ": 6,
     "PK": 6,
     "DE": 5,
     "RO": 5,
     "AT": 5,
-    "BD": 4,
     "ID": 4,
+    "BD": 4,
     "SA": 4,
     "IT": 3,
     "TH": 3,
@@ -62,8 +62,8 @@
     "UA": 2,
     "TW": 2,
     "KR": 2,
-    "VN": 1,
     "MX": 1,
+    "VN": 1,
     "RU": 1,
     "TR": 1,
     "JP": 1,
@@ -72,76 +72,76 @@
   },
   "Cachepôs e vasos": {
    "termo": "cachepot",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "estados": {
     "DF": 100,
-    "RJ": 97,
-    "MG": 96,
-    "TO": 92,
-    "GO": 92,
-    "SP": 91,
-    "SE": 84,
+    "RJ": 96,
+    "MG": 91,
+    "GO": 89,
+    "SP": 88,
     "PI": 79,
-    "RS": 75,
-    "PR": 69,
-    "ES": 69,
-    "SC": 65,
-    "MS": 62,
-    "MT": 52,
-    "RN": 48,
-    "BA": 48,
-    "PB": 42,
-    "PE": 34,
-    "PA": 26,
-    "CE": 25,
-    "AL": 5,
-    "MA": 2,
-    "AM": 2
+    "ES": 72,
+    "PR": 70,
+    "MS": 68,
+    "RS": 64,
+    "SC": 60,
+    "PB": 59,
+    "AL": 56,
+    "MT": 56,
+    "RN": 54,
+    "BA": 45,
+    "PA": 31,
+    "PE": 25,
+    "CE": 24,
+    "SE": 3,
+    "MA": 1
    },
    "cidades": [],
    "termo_mundo": "planter",
-   "atualizado_mundo": "2026-12-28",
+   "atualizado_mundo": "2027-01-02",
    "paises": {
     "DK": 100,
-    "RE": 71,
-    "FR": 61,
-    "NO": 54,
-    "NZ": 48,
-    "SH": 39,
-    "AU": 33,
+    "RE": 73,
+    "FR": 66,
+    "NO": 59,
+    "NZ": 52,
+    "SH": 43,
+    "AU": 36,
     "CA": 22,
-    "BE": 19,
-    "US": 18,
-    "GB": 16,
-    "CI": 16,
-    "ZA": 14,
+    "BE": 20,
+    "US": 20,
+    "CI": 18,
+    "GB": 17,
+    "ZA": 15,
     "IE": 13,
-    "CD": 11,
-    "CH": 10,
-    "SG": 9,
-    "TN": 9,
+    "CD": 12,
+    "CH": 11,
+    "TN": 11,
+    "SG": 10,
     "AE": 9,
     "DZ": 6,
-    "KE": 5,
     "MA": 5,
-    "IN": 4,
+    "HK": 5,
     "MY": 4,
-    "HK": 4,
-    "NL": 4,
+    "IN": 4,
+    "PH": 4,
     "PK": 4,
-    "PH": 3,
+    "NL": 4,
     "SE": 3,
     "NG": 2,
     "BD": 2,
     "PT": 2,
-    "SA": 2,
     "ID": 2,
-    "ES": 1,
+    "SA": 2,
+    "ES": 2,
     "EG": 1,
     "DE": 1,
-    "IT": 1,
     "VN": 1,
-    "RU": 1
+    "IT": 1,
+    "PL": 1,
+    "TH": 1,
+    "RU": 1,
+    "MX": 1
    }
   },
   "Artes com tinta acrílica": {
@@ -407,63 +407,61 @@
   "Luminária lua e litofanias": {
    "estados": {
     "RJ": 100,
-    "RS": 88,
-    "PR": 77,
-    "MG": 66,
-    "SP": 66,
-    "GO": 11,
-    "SC": 11,
-    "CE": 11
+    "RS": 90,
+    "PR": 70,
+    "MG": 60,
+    "SP": 60
    },
    "cidades": [],
    "paises": {
     "GB": 100,
-    "AU": 86,
-    "IE": 77,
-    "DK": 77,
-    "NL": 72,
-    "NZ": 68,
-    "CA": 68,
-    "IN": 63,
-    "PK": 59,
-    "US": 59,
-    "AE": 54,
-    "SE": 54,
-    "NO": 50,
-    "BE": 45,
-    "CH": 45,
-    "ZA": 31,
-    "PH": 22,
-    "NG": 22,
-    "BD": 18,
-    "DE": 18,
-    "PL": 9,
-    "FR": 9,
+    "SH": 82,
+    "AU": 82,
+    "IE": 78,
+    "CA": 65,
+    "NL": 65,
+    "NZ": 60,
+    "IN": 60,
+    "US": 56,
+    "PK": 56,
+    "SE": 52,
+    "AE": 47,
+    "NO": 47,
+    "CH": 39,
+    "ZA": 39,
+    "BE": 34,
+    "DK": 34,
+    "PH": 21,
+    "BD": 17,
+    "DE": 13,
+    "PL": 13,
     "ES": 4,
-    "IT": 4
+    "FR": 4,
+    "IT": 4,
+    "ID": 4
    },
    "termo": "luminária lua",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "moon lamp",
-   "atualizado_mundo": "2026-12-28"
+   "atualizado_mundo": "2027-01-02"
   },
   "Vasos autoirrigáveis e jardim": {
    "estados": {
-    "RS": 100,
-    "MG": 96,
-    "BA": 79,
-    "GO": 74,
-    "SP": 69,
-    "RJ": 67,
-    "AL": 66,
-    "MA": 64,
-    "SC": 62,
-    "MT": 52,
-    "PE": 50,
-    "PR": 44,
-    "PA": 44,
+    "SE": 100,
+    "RS": 89,
+    "MG": 83,
+    "BA": 75,
+    "SP": 61,
+    "GO": 60,
+    "RJ": 57,
+    "SC": 52,
+    "PE": 48,
+    "MT": 44,
+    "PR": 39,
     "ES": 38,
-    "CE": 23
+    "MA": 35,
+    "CE": 32,
+    "PA": 26
    },
    "cidades": [],
    "paises": {
@@ -474,7 +472,7 @@
     "GB": 16
    },
    "termo": "vaso autoirrigável",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "self watering planter",
    "atualizado_mundo": "2026-12-28"
   },
@@ -2101,7 +2099,7 @@
     "TR": 100
    },
    "termo": "diorama 1/64",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "1/64 diorama",
    "atualizado_mundo": "2026-12-29"
   },
@@ -2117,7 +2115,7 @@
     "IN": 33
    },
    "termo": "miniatura personalizada",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "miniature figure",
    "atualizado_mundo": "2026-12-29"
   },
@@ -2134,19 +2132,19 @@
     "DE": 50
    },
    "termo": "miniatura rpg",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "tabletop miniature",
    "atualizado_mundo": "2026-12-29"
   },
   "Brinquedos e fidget": {
    "estados": {
     "SP": 100,
-    "MG": 92,
+    "MG": 84,
     "RS": 84,
-    "SC": 84,
     "RJ": 84,
-    "PR": 69,
-    "DF": 15
+    "SC": 84,
+    "PR": 76,
+    "DF": 7
    },
    "cidades": [],
    "paises": {
@@ -2205,7 +2203,7 @@
     "JP": 1
    },
    "termo": "fidget toy",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "fidget",
    "atualizado_mundo": "2026-12-29"
   },
@@ -2218,7 +2216,7 @@
     "US": 25
    },
    "termo": "placa de nome pet",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "pet name tag",
    "atualizado_mundo": "2026-12-29"
   },
@@ -2245,25 +2243,23 @@
     "BR": 8
    },
    "termo": "escudo de time 3d",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "football club logo",
    "atualizado_mundo": "2026-12-29"
   },
   "Artigos religiosos": {
    "estados": {
     "DF": 100,
-    "CE": 75,
-    "PR": 62,
-    "BA": 58,
-    "MG": 58,
-    "SP": 37,
-    "RJ": 25,
-    "RN": 12,
-    "MT": 4,
+    "CE": 88,
+    "PR": 60,
+    "MG": 52,
+    "BA": 48,
+    "SP": 36,
+    "RJ": 20,
     "PE": 4,
-    "ES": 4,
-    "GO": 4,
-    "SC": 4
+    "MT": 4,
+    "PA": 4,
+    "GO": 4
    },
    "cidades": [],
    "paises": {
@@ -2299,39 +2295,39 @@
     "PL": 1
    },
    "termo": "terço personalizado",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "rosary",
    "atualizado_mundo": "2026-12-29"
   },
   "Natal": {
    "estados": {
     "SP": 100,
-    "MG": 88,
-    "RJ": 80,
-    "PR": 78,
-    "SC": 74,
-    "RS": 68,
-    "ES": 63,
-    "DF": 62,
-    "PE": 55,
-    "RR": 53,
-    "SE": 53,
-    "PA": 52,
-    "GO": 51,
-    "MS": 49,
-    "MT": 49,
-    "AM": 47,
-    "BA": 47,
-    "PB": 43,
-    "RN": 41,
-    "AL": 40,
-    "CE": 38,
-    "TO": 36,
+    "MG": 84,
+    "RJ": 78,
+    "PR": 76,
+    "SC": 71,
+    "RS": 64,
+    "DF": 61,
+    "ES": 61,
+    "PE": 54,
+    "SE": 52,
+    "PA": 51,
+    "MS": 50,
+    "MT": 50,
+    "GO": 49,
+    "RO": 48,
+    "BA": 46,
+    "AM": 44,
+    "PB": 41,
+    "RN": 39,
+    "CE": 39,
+    "AL": 37,
     "PI": 36,
-    "RO": 35,
-    "MA": 29,
-    "AP": 6,
-    "AC": 3
+    "TO": 31,
+    "MA": 27,
+    "AC": 3,
+    "RR": 2,
+    "AP": 2
    },
    "cidades": [],
    "paises": {
@@ -2361,24 +2357,24 @@
     "MX": 1
    },
    "termo": "enfeite de natal",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "christmas ornament",
    "atualizado_mundo": "2026-12-29"
   },
   "Halloween": {
    "estados": {
     "RS": 100,
-    "SP": 58,
-    "PR": 51,
-    "DF": 48,
-    "SC": 40,
-    "PA": 38,
-    "ES": 35,
-    "MG": 32,
-    "PE": 30,
-    "RJ": 27,
-    "BA": 24,
-    "CE": 24
+    "MS": 78,
+    "SP": 62,
+    "DF": 53,
+    "PR": 48,
+    "PE": 35,
+    "SC": 35,
+    "MG": 35,
+    "RJ": 30,
+    "CE": 26,
+    "BA": 25,
+    "GO": 25
    },
    "cidades": [],
    "paises": {
@@ -2418,7 +2414,7 @@
     "ID": 1
    },
    "termo": "decoração de halloween",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "halloween decoration",
    "atualizado_mundo": "2026-12-29"
   },
@@ -2480,7 +2476,7 @@
     "RU": 1
    },
    "termo": "decoração de páscoa",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "easter",
    "atualizado_mundo": "2026-12-30"
   },
@@ -2503,7 +2499,7 @@
     "DE": 6
    },
    "termo": "acessório para carro 3d",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "car accessory",
    "atualizado_mundo": "2026-12-30"
   },
@@ -2511,27 +2507,24 @@
    "estados": {
     "RS": 100,
     "SC": 84,
-    "MT": 83,
-    "SP": 76,
-    "RJ": 71,
-    "PR": 69,
-    "MG": 66,
-    "DF": 61,
-    "RN": 60,
-    "MS": 58,
-    "ES": 53,
-    "PE": 52,
-    "BA": 47,
-    "GO": 47,
-    "CE": 46,
-    "MA": 35,
-    "PA": 27,
-    "RR": 15,
-    "PB": 5,
-    "RO": 4,
-    "PI": 4,
-    "AL": 4,
-    "AM": 2
+    "MT": 79,
+    "SP": 77,
+    "PR": 71,
+    "RJ": 68,
+    "MG": 65,
+    "MS": 59,
+    "ES": 50,
+    "DF": 49,
+    "GO": 49,
+    "BA": 49,
+    "RN": 48,
+    "CE": 39,
+    "PE": 37,
+    "MA": 32,
+    "PA": 31,
+    "SE": 4,
+    "AL": 3,
+    "PB": 3
    },
    "cidades": [],
    "paises": {
@@ -2568,7 +2561,7 @@
     "ES": 1
    },
    "termo": "presente personalizado",
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-02",
    "termo_mundo": "personalized gift",
    "atualizado_mundo": "2026-12-30"
   },
@@ -4294,133 +4287,122 @@
   },
   "Personalizado: Embalagens e kits": {
    "estados": {
-    "MG": 100,
-    "ES": 95,
-    "PE": 88,
-    "MT": 86,
-    "BA": 86,
-    "PA": 85,
-    "RJ": 83,
-    "PB": 83,
+    "ES": 100,
+    "MG": 92,
+    "BA": 83,
     "PI": 82,
-    "SC": 80,
-    "GO": 79,
-    "SE": 79,
-    "CE": 78,
-    "AL": 78,
-    "RN": 76,
-    "SP": 75,
-    "PR": 70,
-    "MA": 69,
-    "RO": 68,
-    "TO": 66,
-    "DF": 66,
-    "RS": 58,
-    "MS": 57,
-    "AM": 42,
-    "AC": 6,
-    "AP": 6
+    "AL": 81,
+    "RN": 80,
+    "RJ": 78,
+    "PA": 78,
+    "PB": 77,
+    "MT": 77,
+    "PE": 75,
+    "CE": 75,
+    "SE": 72,
+    "SC": 69,
+    "SP": 69,
+    "GO": 68,
+    "MA": 65,
+    "PR": 64,
+    "DF": 60,
+    "TO": 57,
+    "RS": 52,
+    "AM": 50,
+    "MS": 49,
+    "RO": 3
    },
    "cidades": [],
    "paises": {},
    "termo": "caixa personalizada",
-   "atualizado": "2026-12-27"
+   "atualizado": "2027-01-02"
   },
   "Personalizado: Festas e eventos": {
    "estados": {
     "RJ": 100,
-    "SP": 80
+    "SP": 100
    },
    "cidades": [],
    "paises": {},
    "termo": "kit festa personalizado",
-   "atualizado": "2026-12-27"
+   "atualizado": "2027-01-02"
   },
   "Personalizado: Corte a laser e MDF": {
    "estados": {
     "GO": 100,
-    "SC": 90,
-    "PE": 81,
-    "BA": 77,
-    "PR": 77,
-    "CE": 72,
-    "SP": 68,
-    "RJ": 68,
-    "MG": 68,
-    "RS": 54,
-    "PB": 9,
-    "DF": 4,
+    "RJ": 90,
+    "SC": 76,
+    "SP": 76,
+    "PR": 71,
+    "PE": 71,
+    "MG": 66,
+    "CE": 66,
+    "BA": 61,
+    "RS": 57,
+    "MS": 9,
+    "PB": 4,
     "PA": 4
    },
    "cidades": [],
    "paises": {},
    "termo": "mdf personalizado",
-   "atualizado": "2026-12-27"
+   "atualizado": "2027-01-02"
   },
   "Personalizado: Sublimação": {
    "estados": {
-    "BA": 100,
-    "MG": 100,
-    "RJ": 87,
-    "SP": 87
+    "RJ": 100,
+    "SP": 75,
+    "MG": 62
    },
    "cidades": [],
    "paises": {},
    "termo": "sublimação personalizada",
-   "atualizado": "2026-12-27"
+   "atualizado": "2027-01-02"
   },
   "Personalizado: Bordado": {
    "estados": {
     "SP": 100,
     "SC": 73,
-    "RS": 65,
-    "MG": 65,
     "RJ": 60,
-    "BA": 56,
-    "PR": 47,
-    "ES": 8,
-    "MS": 8,
+    "MG": 60,
+    "RS": 60,
+    "BA": 39,
+    "ES": 4,
     "DF": 4,
-    "CE": 4,
-    "GO": 4
+    "PA": 4,
+    "PR": 4
    },
    "cidades": [],
    "paises": {},
    "termo": "bordado personalizado",
-   "atualizado": "2026-12-27"
+   "atualizado": "2027-01-02"
   },
   "Personalizado: Logo e identidade visual": {
    "estados": {
     "MT": 100,
-    "BA": 73,
-    "SC": 69,
-    "CE": 65,
-    "GO": 57,
-    "PR": 53,
-    "SP": 53,
-    "RJ": 46,
-    "RS": 34,
-    "MG": 30,
-    "PB": 3,
-    "ES": 3,
-    "PE": 3
+    "GO": 70,
+    "BA": 62,
+    "SC": 59,
+    "CE": 55,
+    "SP": 51,
+    "PE": 48,
+    "PR": 48,
+    "RJ": 44,
+    "MG": 33,
+    "RS": 25,
+    "MA": 3
    },
    "cidades": [],
    "paises": {},
    "termo": "criação de logo",
-   "atualizado": "2026-12-28"
+   "atualizado": "2027-01-02"
   }
  },
  "subindo": {
-  "atualizado": "2027-01-01",
+  "atualizado": "2027-01-02",
   "termos": [
    {
     "busca": "caneta de impressão 3d",
-    "alta": "Mais 60%",
-    "base": "impressão 3d"
-   },
-   {
-    "busca": "calculadora custo impressão 3d",
     "alta": "Mais 50%",
     "base": "impressão 3d"
    },
@@ -4446,72 +4428,62 @@
    },
    {
     "busca": "decoração de ano novo 2027",
-    "alta": "Mais 4.550%",
+    "alta": "Aumento repentino",
     "base": "decoração"
    },
    {
     "busca": "decoração de natal para imprimir",
-    "alta": "Mais 3.750%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração de natal simples e bonita",
-    "alta": "Mais 2.550%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração ano novo",
-    "alta": "Mais 1.800%",
-    "base": "decoração"
-   },
-   {
-    "busca": "natal qual estado",
-    "alta": "Mais 1.750%",
+    "alta": "Mais 3.600%",
     "base": "decoração"
    },
    {
     "busca": "decoração de natal sp",
-    "alta": "Mais 1.750%",
+    "alta": "Mais 2.350%",
     "base": "decoração"
    },
    {
     "busca": "decoração ano novo 2027",
-    "alta": "Mais 1.650%",
+    "alta": "Mais 1.950%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração ano novo",
+    "alta": "Mais 1.900%",
     "base": "decoração"
    },
    {
     "busca": "decoração de ano novo",
-    "alta": "Mais 1.550%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração ano novo simples",
-    "alta": "Mais 1.500%",
-    "base": "decoração"
-   },
-   {
-    "busca": "novembro azul decoração",
-    "alta": "Mais 1.450%",
+    "alta": "Mais 1.650%",
     "base": "decoração"
    },
    {
     "busca": "decoração natal simples",
-    "alta": "Mais 1.350%",
+    "alta": "Mais 1.400%",
     "base": "decoração"
    },
    {
     "busca": "decoração simples de natal",
-    "alta": "Mais 1.300%",
+    "alta": "Mais 1.400%",
     "base": "decoração"
    },
    {
-    "busca": "decoração de porta natal",
+    "busca": "decoração de natal barata e criativa",
+    "alta": "Mais 1.250%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração ano novo simples",
+    "alta": "Mais 1.250%",
+    "base": "decoração"
+   },
+   {
+    "busca": "novembro azul decoração",
     "alta": "Mais 1.100%",
     "base": "decoração"
    },
    {
-    "busca": "decoração mesa natal",
-    "alta": "Mais 1.100%",
+    "busca": "ideias de decoração de natal",
+    "alta": "Mais 1.050%",
     "base": "decoração"
    },
    {
@@ -4525,8 +4497,23 @@
     "base": "decoração"
    },
    {
-    "busca": "ideias de decoração de natal",
+    "busca": "decoração de porta natal",
     "alta": "Mais 1.000%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração mesa de natal",
+    "alta": "Mais 1.000%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração mesa natal",
+    "alta": "Mais 950%",
+    "base": "decoração"
+   },
+   {
+    "busca": "decoração black friday",
+    "alta": "Mais 950%",
     "base": "decoração"
    },
    {
@@ -4535,18 +4522,13 @@
     "base": "decoração"
    },
    {
-    "busca": "decoração de natal barata e criativa",
-    "alta": "Mais 950%",
-    "base": "decoração"
-   },
-   {
-    "busca": "decoração reveillon 2027",
+    "busca": "decoração de natal simples e bonita",
     "alta": "Mais 900%",
     "base": "decoração"
    },
    {
-    "busca": "kit decoração de natal",
-    "alta": "Mais 900%",
+    "busca": "papai noel",
+    "alta": "Mais 850%",
     "base": "decoração"
    }
   ]
